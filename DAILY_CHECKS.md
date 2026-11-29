@@ -4,6 +4,18 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-11-29
+부분 확인 / Partial review
+
+확인 시각 / Reviewed at: 2026-11-29 10:07 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) · [CLI 0.172.0](https://github.com/openai/codex/releases/tag/rust-v0.172.0) | 11월 28일 점검과 같이 추천 순서는 6.2 Astra·6.2 Sol·6.1 Terra·Luna이며, 두 6.2 모델에는 CLI 0.166.0 이상이 필요합니다. 11월 24일 공개된 0.172.0이 최신 정식 CLI입니다. / The order remains 6.2 Astra, 6.2 Sol, 6.1 Terra, and Luna, as on November 28. Both 6.2 models require CLI 0.166.0 or later. The November 24 release, 0.172.0, remains the latest stable CLI. |
+| [Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) · [Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) · [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) | Pro $200의 6.2 Sol Ultrafast는 Codex 전용이며 기존 한도를 사용합니다. Pro $500은 두 6.2 모델의 Ultrafast를 지원합니다. 6.2 Ultrafast의 포함 사용량 요율 6배는 11월 28일과 같습니다. / Pro $200 limits 6.2 Sol Ultrafast to Codex within the existing plan allowance. Pro $500 supports Ultrafast for both 6.2 models. The 6× included-usage rate for 6.2 Ultrafast matches the November 28 review. |
+| [Official use cases](https://learn.chatgpt.com/use-cases/all) · [Published catalog](https://swhan0329.github.io/codex-101/use-cases.html) | 12개 컬렉션과 고유 원문 121개를 확인했습니다. 11월 28일 점검본과 비교해 본문과 Starter prompt는 같았습니다. 게시 117개 중 영어 Starter prompt 110개가 공식 복사 값과 일치하고, 7개는 양쪽 모두 프롬프트가 없습니다. / Checked 121 distinct originals across 12 collections. Their bodies and Starter prompts match the November 28 review. Of 117 published cases, 110 English Starter prompts match the official copy values, and seven have no prompt on either side. |
+| Review / 검수 | 가이드 요약과 요금 안내에 Pro $200의 Codex 전용 조건을 한영으로 명시했습니다. 제품 UI·화면 변경은 보류입니다. 카탈로그 전체 한영 본문과 실제 복사 동작은 확인 중입니다. 소셜 원문 확인 미완료. / Clarified the Codex-only scope of Pro $200 in the bilingual guide summary and pricing section. Product UI and visual changes remain pending. Full bilingual catalog prose and actual clipboard behavior remain under review. Social originals not fully verified. |
+
 ## 2026-11-28
 부분 확인 / Partial review
 
