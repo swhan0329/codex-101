@@ -4,6 +4,19 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-11-30
+부분 확인 / Partial review
+
+확인 시각 / Reviewed at: 2026-11-30 10:05 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Authentication](https://learn.chatgpt.com/docs/auth) · [Pricing](https://learn.chatgpt.com/docs/pricing#feature-availability) | 공식 지원 표에 따라 API 키로 데스크톱 앱의 로컬 Codex를 사용할 수 있다는 점을 한영 요금표와 인증 안내에 반영했습니다. 표준 OpenAI API 요금이 적용되며, Codex Cloud는 ChatGPT 로그인이 필요합니다. 기존 CLI 예제에는 이미 설정한 키를 표준 입력으로 전달하는 로그인 명령을 넣었습니다. / The bilingual pricing and authentication sections now reflect documented API-key support for local Codex in the desktop app. Standard OpenAI API rates apply, and Codex Cloud requires ChatGPT sign-in. The existing CLI example now signs in by passing a key already set in the environment through standard input. |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) · [CLI 0.172.0](https://github.com/openai/codex/releases/tag/rust-v0.172.0) | 11월 29일 점검과 같은 추천 순서인 6.2 Astra·6.2 Sol·6.1 Terra·Luna를 확인했습니다. 11월 24일 공개된 0.172.0이 최신 정식 CLI이며 두 6.2 모델에는 CLI 0.166.0 이상이 필요합니다. / The recommended order remains 6.2 Astra, 6.2 Sol, 6.1 Terra, and Luna, as on November 29. Version 0.172.0, released November 24, remains the latest stable CLI, and both 6.2 models require CLI 0.166.0 or later. |
+| [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) · [Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) | 같은 모델의 Standard 대비 두 6.2 모델의 Fast 기본 요율은 2배, Ultrafast 포함 사용량 요율은 6배입니다. Pro $200에서 6.2 Sol Ultrafast는 Codex 전용이며 기존 한도를 사용합니다. 11월 29일 확인 내용과 같습니다. / Relative to Standard on the same model, the baseline 6.2 Fast multiplier is 2× and Ultrafast draws down included usage at 6×. Pro $200 includes 6.2 Sol Ultrafast in Codex within the existing plan allowance. These terms match the November 29 review. |
+| [Official use cases](https://learn.chatgpt.com/use-cases/all) · [Published catalog](https://swhan0329.github.io/codex-101/use-cases.html) | 12개 컬렉션의 고유 원문 121개는 11월 29일 점검본과 같았습니다. 게시 사례 117개 중 영어 Starter prompt 110개가 공식 복사 값과 정확히 일치하고, 7개는 양쪽 모두 프롬프트가 없습니다. / The 121 distinct originals across 12 collections match the November 29 review. Of 117 published cases, 110 English Starter prompts match the official copy values exactly, and 7 have no prompt on either side. |
+| Review / 검수 | API 키 이용 범위와 CLI 예제를 한영 정적 검증 후 가이드에 반영했습니다. 제품 UI·화면 변경은 보류입니다. 카탈로그 전체 한영 본문과 실제 복사 동작은 확인 중입니다. 소셜 원문 확인 미완료. / Updated the guide’s API-key coverage and CLI example after bilingual static checks. Product UI and visual changes remain pending. Full bilingual catalog prose and actual clipboard behavior remain under review. Social originals not fully verified. |
+
 ## 2026-11-29
 부분 확인 / Partial review
 

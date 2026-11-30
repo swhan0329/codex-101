@@ -20,7 +20,7 @@
     <link rel="stylesheet" href="style.css?v=20261124-recent-updates" />
 </head>
 
-<body data-page="home" data-updated="2026-11-29">
+<body data-page="home" data-updated="2026-11-30">
     <a class="skip-link" href="#toc" data-i18n="skip_to_content">본문으로 바로가기</a>
     <script src="ebook-banner.js?v=20261016-ebook-banner"></script>
     <!-- Language Toggle -->
@@ -349,7 +349,7 @@
                 <blockquote data-i18n="s1_philosophy">"코드를 쓰는 도구 → 작업을 끝내는 에이전트"</blockquote>
                 <p data-i18n="s1_desc">지금 사용 방식에 영향을 주는 변화 세 가지만 먼저 확인하세요. 모델·요금·설정의 자세한 설명은 각 장에서 볼 수 있습니다.</p>
                 <h3 data-i18n="s1_timeline_title">지금 확인할 변화</h3>
-                <p class="command-refs" data-i18n="s1_checked">이 요약·모델·속도 안내의 공식 문서 확인 · 2026년 11월 29일</p>
+                <p class="command-refs" data-i18n="s1_checked">이 요약·모델·속도 안내의 공식 문서 확인 · 2026년 11월 30일</p>
                 <!-- Keep at most three current, actionable highlights. Replace rather than append;
                      verify official sources and the checked date. Link to the official Changelog for history. -->
                 <div class="tip-grid current-updates" id="current-updates">
@@ -678,7 +678,7 @@
                                     <tr>
                                         <td>API Key</td>
                                         <td data-i18n="s4_usage_based">토큰 사용량 기반</td>
-                                        <td data-i18n="s4_codex_api">CLI/IDE/SDK 전용, 클라우드 기능 없음. API-key 사용 시 실제 모델 선택기와 표준 API 가격표를 함께 확인</td>
+                                        <td data-i18n="s4_codex_api">데스크톱 앱의 로컬 Codex, CLI·IDE·SDK에서 지원합니다. Codex Cloud는 사용할 수 없으며 표준 OpenAI API 요금이 적용됩니다.</td>
                                     </tr>
                                 </tbody>
                             </table>
@@ -762,7 +762,7 @@
                     </div>
                 </div>
 
-                <p class="command-refs" data-i18n-html="s4_refs">출처: <a href="https://developers.openai.com/codex/quickstart/" target="_blank">Quickstart</a> · <a href="https://developers.openai.com/codex/pricing/" target="_blank">Codex pricing</a> · <a href="https://help.openai.com/en/articles/20001106-codex-rate-card" target="_blank">Codex rate card</a> · <a href="https://developers.openai.com/codex/speed" target="_blank">Speed</a> · <a href="https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits" target="_blank">ChatGPT Business models and limits</a></p>
+                <p class="command-refs" data-i18n-html="s4_refs">출처: <a href="https://developers.openai.com/codex/quickstart/" target="_blank">Quickstart</a> · <a href="https://learn.chatgpt.com/docs/pricing#feature-availability" target="_blank">Codex pricing</a> · <a href="https://help.openai.com/en/articles/20001106-codex-rate-card" target="_blank">Codex rate card</a> · <a href="https://developers.openai.com/codex/speed" target="_blank">Speed</a> · <a href="https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits" target="_blank">ChatGPT Business models and limits</a></p>
             </section>
 
             <!-- Section 4 -->
@@ -811,7 +811,7 @@
                         <div class="callout app-signin-step">
                             <h4 data-i18n="s5_install_signin">공통 · 로그인과 프로젝트</h4>
                             <p data-i18n="s5_install_signin_desc">설치한 앱을 실행해 ChatGPT 계정으로 로그인한 뒤 Codex에서 프로젝트를 만들거나 폴더를 엽니다.</p>
-                            <p class="install-path-note" data-i18n="s5_install_api_note">API 키 로그인은 일부 workspace·cloud 기능이 제한될 수 있습니다.</p>
+                            <p class="install-path-note" data-i18n="s5_install_api_note">데스크톱 앱의 로컬 Codex는 API 키 로그인도 지원합니다. 표준 OpenAI API 요금이 적용되며 일부 워크스페이스 기능이 제한됩니다.</p>
                         </div>
 
                         <div class="windows-runtime-panel">
@@ -881,8 +881,8 @@ codex --version</code></pre>
                         <pre data-i18n-html="code_s5_auth"><code><span class="c"># ChatGPT 계정 로그인 (권장)</span>
 codex login
 
-<span class="c"># 또는 API 키 사용</span>
-export OPENAI_API_KEY="your-api-key-here"</code></pre>
+<span class="c"># 또는 이미 설정한 API 키로 로그인</span>
+printenv OPENAI_API_KEY | codex login --with-api-key</code></pre>
                     </article>
 
                     <article class="setup-block">
@@ -2591,7 +2591,7 @@ codex --search "optimize with Next.js 15"
                     <h2 data-i18n="changelog_title">최근 업데이트</h2>
                     <p class="overview-fact-date">
                         <span data-i18n="home_guide_updated_label">가이드 수정일</span>
-                        <span class="live-date" data-date-format="long">2026년 11월 29일</span>
+                        <span class="live-date" data-date-format="long">2026년 11월 30일</span>
                     </p>
                 </div>
                 <ul class="changelog-list changelog-recent" role="list">
@@ -2701,13 +2701,13 @@ codex --search "optimize with Next.js 15"
                     href="https://github.com/swhan0329/codex-101" target="_blank">PR을 보내 주세요</a>.</p>
             <p class="footer-meta">
                 <span data-i18n="home_guide_updated_label">가이드 수정일</span>:
-                        <span class="live-date" data-date-format="long">2026년 11월 29일</span>
+                        <span class="live-date" data-date-format="long">2026년 11월 30일</span>
             </p>
             <p class="footer-meta">Made by <a href="https://github.com/swhan0329" target="_blank">@swhan0329</a></p>
         </div>
     </footer>
 
-    <script src="i18n.js?v=20261129-ultrafast-scope"></script>
+    <script src="i18n.js?v=20261130-api-auth"></script>
     <script src="app.js?v=20261118-mobile-reading"></script>
 </body>
 
