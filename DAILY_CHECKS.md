@@ -4,6 +4,18 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-01
+부분 확인 / Partial review
+
+확인 시각 / Reviewed at: 2026-12-01 10:05 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Business models and limits](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits) · [Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) · [ChatGPT rate card](https://help.openai.com/en/articles/11481834-chatgpt-rate-card-business-enterpriseedu-credit-based-pricing) | 11월 30일에 기록한 6.2 Fast 기본 요율에 Business 한시 예외를 반영했습니다. 12월 31일까지 Business Standard·Premium 좌석의 Work·Codex에서 지원 모델의 Fast는 같은 모델의 Standard와 동일한 비율로 포함 사용량 또는 구매 크레딧을 차감합니다. / Added the temporary Business exception to the 6.2 Fast baseline recorded November 30. Through December 31, Fast on supported models in Work and Codex draws down included usage or purchased credits at the Standard rate for the same model on Business Standard and Premium seats. |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) · [CLI 0.172.0](https://github.com/openai/codex/releases/tag/rust-v0.172.0) | 11월 30일 점검과 같이 추천 순서는 6.2 Astra·6.2 Sol·6.1 Terra·Luna이며, 두 6.2 모델에는 CLI 0.166.0 이상이 필요합니다. 최신 정식 CLI는 11월 24일 공개된 0.172.0입니다. 변경 로그의 2025년 10월 6일 정식 출시 항목에 Python SDK 예제가 추가됐습니다. / As on November 30, the recommendations are 6.2 Astra, 6.2 Sol, 6.1 Terra, and Luna, and both 6.2 models require CLI 0.166.0 or later. The latest stable CLI remains 0.172.0, released November 24. The October 6, 2025 general availability entry in the changelog now includes a Python SDK example. |
+| [Official use cases](https://learn.chatgpt.com/use-cases/all) · [Bills and subscriptions](https://learn.chatgpt.com/use-cases/track-bills-subscriptions-and-spending) · [ChatGPT Finances](https://help.openai.com/en/articles/20001222-finances-in-chatgpt) | 공식 121개 원문을 대조했습니다. 11월 30일 이후 청구서·구독 사례에 연결된 이메일을 이용하는 방법이 추가되어 한영 요약과 Finances 제공 범위를 갱신했습니다. 게시 사례 117개 중 영어 Starter prompt 110개는 공식 복사 값과 일치했고 7개는 양쪽 모두 없었습니다. / Compared 121 official case originals. The bills and subscriptions case added an option using connected email since the November 30 review, so the bilingual summary and Finances availability were updated. Of 117 published cases, 110 English Starter prompts matched the official copy values, and seven had no prompt on either side. |
+| Review / 검수 | Business Fast 요율과 청구서·구독 사례의 사실 설명을 한영 정적 검증 후 가이드에 반영했습니다. 새 이메일 연결 절차·제품 UI·화면 변경은 보류이며, 카탈로그 전체 한영 본문과 실제 복사 동작은 확인 중입니다. 소셜 원문 확인 미완료. / Updated factual guide copy for Business Fast rates and the bills and subscriptions case after bilingual static checks. New email setup instructions, product UI, and visual changes remain pending. Full bilingual catalog prose and actual clipboard behavior remain under review. Social originals not fully verified. |
+
 ## 2026-11-30
 부분 확인 / Partial review
 
