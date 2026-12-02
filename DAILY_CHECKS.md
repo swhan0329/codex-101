@@ -4,6 +4,19 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-02
+부분 확인 / Partial review
+
+확인 시각 / Reviewed at: 2026-12-02 10:02 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Business models and limits](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits) · [Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) | Work·Codex 주간 포함 사용량 2배 혜택을 받는 Business 워크스페이스의 신규 생성 기한이 11월 30일에서 12월 7일로 연장됐습니다. Standard·Premium 좌석에 12월 31일까지 적용되며, Standard의 5시간 한도는 그대로입니다. 12월 1일에 확인한 지원 모델의 Business Fast 1배 요율도 12월 31일까지 적용됩니다. / The creation deadline for new Business workspaces to qualify for double weekly included Work and Codex usage moved from November 30 to December 7. The allowance applies to Standard and Premium seats through December 31, with the Standard five-hour limit still in effect. The temporary 1× Business Fast rate for supported models, confirmed December 1, also runs through December 31. |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) · [Models in ChatGPT](https://help.openai.com/en/articles/20001354-gpt-6-and-other-models-in-chatgpt) | 12월 1일과 같이 Work·Codex의 추천 순서는 6.2 Astra·6.2 Sol·6.1 Terra·Luna입니다. 두 6.2 모델에는 CLI 0.166.0 이상이 필요하고, 최신 정식 CLI는 11월 24일 공개된 0.172.0입니다. Chat에 순차 배포 중인 6.2의 적용 범위가 Instant와 Thinking임을 명시하고 현행 모델 문서에 연결했습니다. / As on December 1, the Work and Codex recommendations are 6.2 Astra, 6.2 Sol, 6.1 Terra, and Luna. Both 6.2 models require CLI 0.166.0 or later, and 0.172.0, released November 24, remains the latest stable CLI. The guide now links to the current models article and specifies that the 6.2 rollout in Chat covers Instant and Thinking. |
+| [Official use cases](https://learn.chatgpt.com/use-cases/all) · [Published catalog](https://swhan0329.github.io/codex-101/use-cases.html) | 12개 컬렉션의 고유 사례 121개 원문을 대조했습니다. 본문과 Starter prompt는 12월 1일 점검본과 같았습니다. 게시 사례 117개 중 영어 Starter prompt 110개가 공식 복사 값과 정확히 일치했고 7개는 양쪽 모두 없었습니다. / Compared the originals for 121 distinct cases across 12 collections. Their bodies and Starter prompts matched the December 1 review. Of 117 published cases, 110 English Starter prompts exactly matched the official copy values and seven had no prompt on either side. |
+| [Gabriel Chua](https://x.com/gabrielchua/status/2127663526978400517) | Gabriel은 12월 1일(KST) 자신의 컴퓨터 활동 기록을 참고해 Codex로 dot 맞춤 지침 초안을 만든 경험을 공유했습니다. 작성자 개인의 사용 사례입니다. / On December 1 (KST), Gabriel shared how he used Codex to draft custom instructions for his dot based on his own computer activity history. This is the author’s own example. |
+| Review / 검수 | Business 혜택 기간과 Chat의 6.2 적용 범위를 한영 정적 검증 후 가이드에 반영했습니다. 새 사용량 분석 절차와 제품 UI·화면 변경은 보류입니다. 카탈로그 전체 한영 본문과 실제 복사 동작은 확인 중입니다. 소셜 원문 확인 미완료. / Updated the Business eligibility window and the scope of 6.2 in Chat after bilingual static checks. New usage analytics instructions, product UI, and visual changes remain pending. Full bilingual catalog prose and actual clipboard behavior remain under review. Social originals not fully verified. |
+
 ## 2026-12-01
 부분 확인 / Partial review
 
