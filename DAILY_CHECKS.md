@@ -4,6 +4,20 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-04
+부분 확인 / Partial review
+
+확인 시각 / Reviewed at: 2026-12-04 10:08 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) · [Model Release Notes](https://help.openai.com/en/articles/9624314-model-release-notes) | 12월 3일 점검본 이후 공식 문서에 GPT-5.6 Sol·Terra 전환 일정이 추가됐습니다. 12월 2일 대부분의 Codex 사용자 모델 목록에서 두 모델이 빠졌습니다. 12월 23일부터 전환 대상 스레드에 다음 메시지를 보내면 각각 6.2 Sol·6.1 Terra로 바뀝니다. Daybreak Blue는 5.6 Sol을, UAE 추론 상주 워크스페이스는 당분간 5.6 Terra를 유지합니다. 5.6 Luna는 Work·Codex에서 계속 제공됩니다. / Since the December 3 review, the official docs added the GPT-5.6 Sol and Terra transition. Codex dropped both models from the picker for most users on December 2. From December 23, sending the next message in an affected thread switches it to 6.2 Sol or 6.1 Terra, respectively. Daybreak Blue retains 5.6 Sol, and workspaces with UAE inference residency retain 5.6 Terra for now. 5.6 Luna remains available in Work and Codex. |
+| [Pricing](https://learn.chatgpt.com/docs/pricing#token-rates) · [ChatGPT rate card](https://help.openai.com/en/articles/11481834-chatgpt-rate-card-business-enterpriseedu-credit-based-pricing) · [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) | 5.6 Sol의 프로모션이 종료됐습니다. 12월 3일 점검본과 비교해 5.6 Sol과 Daybreak Blue의 100만 토큰당 요율이 입력 100·캐시 입력 10·출력 500에서 125·12.5·750 ChatGPT 크레딧으로 각각 바뀌었습니다. Speed 문서는 Pro $200의 6.2 Sol Ultrafast가 Codex 전용임을 명시합니다. / The 5.6 Sol promotion has ended. Compared with December 3, rates per million input, cached input, and output tokens rose from 100, 10, and 500 to 125, 12.5, and 750 ChatGPT credits for both 5.6 Sol and Daybreak Blue. The Speed docs specify that Pro $200 offers 6.2 Sol Ultrafast in Codex only. |
+| [Models](https://learn.chatgpt.com/docs/models) · [CLI 0.173.0](https://github.com/openai/codex/releases/tag/rust-v0.173.0) | 추천 순서는 12월 3일과 같은 6.2 Astra·6.2 Sol·6.1 Terra·Luna입니다. 12월 2일 공개된 0.173.0이 최신 정식 CLI입니다. / The recommendation order remains 6.2 Astra, 6.2 Sol, 6.1 Terra, and Luna, as on December 3. Version 0.173.0, released December 2, remains the latest stable CLI. |
+| [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · [Plugins in ChatGPT](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt) | 12월 3일 공지는 편집 권한이 있으면 워크스페이스 플러그인의 설명과 스킬 지침·파일 등을 ChatGPT에서 대화 없이 편집할 수 있다고 안내합니다. 데스크톱 앱과 확장 프로그램에는 26.1117.10607 이상이 필요합니다. / The December 3 announcement documents direct editing of workspace plugin descriptions, skill instructions, and skill files in ChatGPT for users with edit permissions. The desktop app and extension require version 26.1117.10607 or later. |
+| [Official use cases](https://learn.chatgpt.com/use-cases/all) · [Published catalog](https://swhan0329.github.io/codex-101/use-cases.html) | 12개 컬렉션의 고유 사례 원문 121개를 12월 3일과 대조했습니다. 게시 사례 117개 중 영어 Starter prompt 110개는 공식 복사 값과 정확히 같고 7개는 양쪽 모두 프롬프트가 없습니다. / Compared the 121 distinct case originals across 12 collections with the December 3 review. Of 117 published cases, 110 English Starter prompts exactly match the official copy values, and seven have no prompt on either side. |
+| Review / 검수 | 모델 전환과 크레딧 요율을 한영 정적 검증 후 가이드에 반영했습니다. 플러그인 편집을 포함한 새 제품 조작 절차와 화면 변경, 카탈로그 전체 한영 본문과 실제 복사 동작은 확인 중입니다. 소셜 원문 확인 미완료. / Updated the bilingual guide with the model transition and credit rates after static checks. New product steps, including plugin editing, and visual changes remain pending, along with full bilingual catalog prose and actual clipboard behavior. Social originals not fully verified. |
+
 ## 2026-12-03
 부분 확인 / Partial review
 
