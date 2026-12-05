@@ -4,6 +4,19 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-05
+부분 확인 / Partial review
+
+확인 시각 / Reviewed at: 2026-12-05 10:01 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Changelog](https://learn.chatgpt.com/docs/changelog) · [CLI 0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0) | 최신 정식 CLI는 12월 4일 점검 때의 0.173.0에서 같은 날 공개된 0.174.0으로 바뀌었습니다. 터미널에서 Cloud 대화를 시작하고 재개할 수 있으며, 연결이 끊긴 뒤 누락된 응답을 복구하고 초안을 보존합니다. 붙여넣은 텍스트를 키 입력으로 전달하는 터미널에서도 여러 줄의 줄바꿈과 들여쓰기를 유지합니다. / The latest stable CLI moved from 0.173.0 at the December 4 review to 0.174.0, released later that day. The CLI supports starting and resuming Cloud chats from the terminal, recovers missed replies after a disconnect, and preserves drafts. Multiline pastes retain line breaks and indentation in terminals that send pasted text as keystrokes. |
+| [Models](https://learn.chatgpt.com/docs/models) · [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) · [Pricing](https://learn.chatgpt.com/docs/pricing#token-rates) | 12월 4일과 같은 추천 순서인 6.2 Astra·6.2 Sol·6.1 Terra·Luna를 재확인했습니다. Pro $200의 6.2 Sol Ultrafast는 Codex 전용이고, 5.6 Sol과 Daybreak Blue의 Standard 요율은 각각 100만 토큰당 입력 125·캐시 입력 12.5·출력 750 ChatGPT 크레딧입니다. / Confirmed the December 4 recommendation order of 6.2 Astra, 6.2 Sol, 6.1 Terra, and Luna. Pro $200 offers 6.2 Sol Ultrafast in Codex only. At Standard speed, GPT-5.6 Sol and Daybreak Blue each use 125, 12.5, and 750 ChatGPT credits per million input, cached input, and output tokens, respectively. |
+| [Official use cases](https://learn.chatgpt.com/use-cases/all) · [Published catalog](https://swhan0329.github.io/codex-101/use-cases.html) | 12개 컬렉션에서 고유 사례 원문 121개를 읽었습니다. 12월 4일과 비교해 사례 본문과 게시된 영어 Starter prompt 값이 일치했습니다. 게시 사례 117개 중 영어 복사 값 110개가 공식 원문과 정확히 같고, 7개는 양쪽 모두 프롬프트가 없습니다. / Reviewed 121 distinct case originals across 12 collections. The case bodies and published English Starter prompt values matched the December 4 review. Of the 117 published cases, 110 English copy values match the official originals exactly, and seven have no prompt on either side. |
+| [Gabriel Chua](https://x.com/gabrielchua/status/2128790705866997958) | Gabriel은 12월 4일(KST) 첫 사이트 만들기, 공유 권한 관리, 닷에 사이트 수정 맡기기 등을 다루는 ChatGPT Sites 입문 튜토리얼 5편을 소개했습니다. / On December 4 (KST), Gabriel shared five introductory ChatGPT Sites tutorials covering topics such as creating a first site, managing sharing permissions, and asking a dot to update a site. |
+| Review / 검수 | CLI 릴리스 요약을 한영 정적 검증 범위에서 가이드에 반영했습니다. 새 제품 조작 절차와 화면 변경, 카탈로그 전체 한영 본문과 실제 복사 동작은 검증이 남았습니다. 소셜 원문 확인 미완료. / The guide incorporates the CLI release summary within the scope of bilingual static checks. New product procedures, visual changes, full bilingual catalog prose, and actual clipboard behavior still need verification. Social originals not fully verified. |
+
 ## 2026-12-04
 부분 확인 / Partial review
 
