@@ -4,6 +4,19 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-06
+부분 확인 / Partial review
+
+확인 시각 / Reviewed at: 2026-12-06 10:03 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) | 12월 5일 점검본 이후 확인한 12월 4일 공지는 입력 예측의 베타 종료를 알립니다. 지원 지역의 만 18세 이상 개인 Pro 사용자는 데스크톱 Codex의 로컬·SSH 대화에서 계속 이용할 수 있습니다. Codex Cloud 대화와 데스크톱·웹·모바일의 Work에는 순차 확대 중입니다. 제안을 생성해도 크레딧이나 사용 한도가 차감되지 않으며, 메시지를 보내면 일반 한도와 과금 기준이 적용됩니다. / The December 4 release note, newly observed since the December 5 review, announces that composer predictions exited beta. They remain available in local and SSH chats in desktop Codex for personal Pro users aged 18 and older in supported regions. Access is gradually expanding to Codex Cloud chats and to Work on desktop, web, and mobile. Generating a suggestion uses no credits or allowance. Normal limits and billing apply when you send the message. |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) · [Pricing](https://learn.chatgpt.com/docs/pricing) | 12월 5일과 같은 추천 순서인 6.2 Astra·6.2 Sol·6.1 Terra·Luna와 최신 정식 CLI 0.174.0을 재확인했습니다. 6.2 Astra·Sol의 Codex 기본 컨텍스트는 각각 272,000·500,000토큰입니다. 두 모델의 Standard 출력은 100만 토큰당 각각 1,000·250 ChatGPT 크레딧입니다. / Confirmed the December 5 recommendation order of 6.2 Astra, 6.2 Sol, 6.1 Terra, and Luna, and stable CLI 0.174.0. Default Codex context windows for 6.2 Astra and Sol are 272,000 and 500,000 tokens, respectively. At Standard speed, they use 1,000 and 250 ChatGPT credits per million output tokens, respectively. |
+| [Business models and limits](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits) | 한시 혜택의 두 기한을 재확인했습니다. Business Standard·Premium의 지원 모델 Fast는 12월 31일까지 같은 모델의 Standard 요율을 적용합니다. 11월 23일~12월 7일에 만든 Business 워크스페이스의 Standard·Premium 좌석은 12월 31일까지 Work·Codex 주간 포함 사용량이 두 배입니다. Standard의 5시간 한도는 그대로입니다. / Confirmed two promotional deadlines. Business Standard and Premium seats use Fast at the same model’s Standard rate on supported models through December 31. Standard and Premium seats in Business workspaces created November 23 through December 7 receive double weekly included usage for Work and Codex through December 31. The Standard five-hour limit still applies. |
+| [Official use cases](https://learn.chatgpt.com/use-cases/all) · [Published catalog](https://swhan0329.github.io/codex-101/use-cases.html) | 12개 컬렉션과 고유 사례 원문 121개를 12월 5일 점검본과 대조했습니다. 본문은 같았습니다. 게시 사례 117개 중 영어 Starter prompt 복사 값 110개가 원문과 정확히 일치했고, 7개는 양쪽 모두 프롬프트가 없습니다. / Compared 12 collections and 121 distinct case originals with the December 5 review. The case bodies matched. Of the 117 published cases, 110 English Starter prompt copy values match the originals exactly, and seven have no prompt on either side. |
+| Review / 검수 | 입력 예측의 공식 제공 조건과 과금 안내를 한영 정적 검증 후 가이드에 반영했습니다. 제품 조작 절차와 화면 변경, 카탈로그 전체 한영 본문과 실제 복사 동작은 확인이 남았습니다. 소셜 원문 확인 미완료. / The guide incorporates documented prediction availability and billing after bilingual static checks. Product procedures, visual changes, full bilingual catalog prose, and actual clipboard behavior still need verification. Social originals not fully verified. |
+
 ## 2026-12-05
 부분 확인 / Partial review
 

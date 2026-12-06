@@ -100,7 +100,7 @@ const translations = {
 
         dotmobile10_d: "Dominik은 모바일에서 dot을 만들고 Codex 작업 맥락을 이어가는 업데이트를 소개했습니다. 최신 ChatGPT 모바일 앱에서 이름·외형·플러그인을 설정한 뒤 이어갈 Codex 대화와 다음 할 일을 지정하세요. 공식 문서는 기존 대화·자동화 맥락 활용과 Work 자동화 읽기·수정을 지원한다고 설명합니다. 결과와 저장된 일정은 다시 확인하세요. Dots의 플랜·지역·권한 조건이 적용되며 로컬 실행에는 연결된 컴퓨터가 필요합니다.",
         dotmobile10_t: "모바일 dot에서 기존 Codex 작업 이어가기",
-        predict10_d: "Tibo는 10월 9일 데스크톱 입력 예측이 Pro에 포함되며 사용량을 소모하지 않는다고 설명했습니다. OpenAI Developers는 Pro 대상 베타로 발표했습니다. 제안이 보이면 대상 파일·실행 범위·완료 기준을 확인하고 필요한 부분을 고친 뒤 보내세요. 대화와 말투를 바탕으로 한 제안이며, 제안 기능의 사용량 설명을 실제 작업 실행의 무료 제공으로 해석하지 마세요.",
+        predict10_d: "10월 Pro 베타로 소개된 입력 예측이 12월 4일 베타를 마쳤습니다. 지원 지역의 만 18세 이상 개인 Pro 사용자는 데스크톱 Codex의 로컬·SSH 대화에서 계속 이용할 수 있습니다. Codex Cloud 대화와 데스크톱·웹·모바일의 Work에는 순차 확대 중입니다. 제안을 보내기 전에 대상과 범위, 완료 기준을 확인하세요. 제안을 생성해도 크레딧이나 사용 한도가 차감되지 않으며, 메시지를 보내면 일반 한도와 과금 기준이 적용됩니다.",
         predict10_t: "입력 예측은 다음 요청의 초안으로 검토",
         changelog_oct10_d: "6.1 Sol Ultrafast의 플랜·지역·사용량을 반영하고 모바일 dot 생성·Codex 후속 작업 안내를 갱신했습니다. Pro 입력 예측 베타와 Windows MXC 조건을 추가했습니다.",
         changelog_oct10_t: "10월 10일 · Sol Ultrafast·모바일 dot·입력 예측",
@@ -1370,7 +1370,7 @@ const translations = {
 
         dotmobile10_d: "Dominik introduced mobile dot setup and improved Codex thread context. In the latest ChatGPT mobile app, set up its name, appearance, and plugins, then identify the existing Codex thread and next action. Official docs describe using conversation and automation context, plus reading and editing Work automations. Review the result and saved schedule. Dots plan, region, and permission requirements apply; local execution needs a connected computer.",
         dotmobile10_t: "Continue existing Codex work through your mobile dot",
-        predict10_d: "On October 9, Tibo said desktop composer predictions are included in Pro without consuming usage. OpenAI Developers announced a beta for Pro users. When a suggestion appears, check its target files, scope, and completion criteria; edit it before sending. Suggestions use conversation context and tone. The statement about prediction usage does not make execution of the resulting task free.",
+        predict10_d: "Composer predictions, introduced in October as a Pro beta, exited beta on December 4. Personal Pro users aged 18 and older in supported regions can still use predictions in local and SSH chats in desktop Codex. Access is gradually expanding to Codex Cloud chats and to Work on desktop, web, and mobile. Review the target, scope, and completion criteria before sending a suggestion. Generating a suggestion uses no credits or allowance. Normal limits and billing apply when you send the message.",
         predict10_t: "Review composer predictions as a draft for your next request",
         changelog_oct10_d: "Updated Sol 6.1 Ultrafast plans, regions, and usage; mobile dot setup and Codex follow-ups; Pro composer predictions beta; and Windows MXC requirements.",
         changelog_oct10_t: "October 10 · Sol Ultrafast, mobile dots, and composer predictions",
