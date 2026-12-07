@@ -4,6 +4,19 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-07
+부분 확인 / Partial review
+
+확인 시각 / Reviewed at: 2026-12-07 10:07 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) · [CLI 0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0) | 12월 6일 점검과 비교해 Work·Codex의 추천 순서(6.2 Astra·6.2 Sol·6.1 Terra·Luna)와 최신 정식 CLI 0.174.0이 같습니다. 12월 4일자 CLI 릴리스에서 새 터미널 대화의 추론 요약 형식으로 Auto·Concise·Detailed·None을 지원하고, OpenAI 모델의 기본값은 Auto임을 추가로 확인했습니다. / The Work and Codex recommendation order (6.2 Astra, 6.2 Sol, 6.1 Terra, and Luna) and latest stable CLI (0.174.0) match the December 6 review. The December 4 CLI release also confirms that new terminal chats support Auto, Concise, Detailed, and None for reasoning summaries, with Auto as the default for OpenAI models. |
+| [Pricing](https://learn.chatgpt.com/docs/pricing) · [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) | 12월 6일과 비교해 6.2 Astra·Sol의 크레딧 요율과 속도 제공 조건은 같습니다. 적격 구매 크레딧과 Enterprise 종량제의 6.2 Ultrafast 요율은 같은 모델 Standard의 3배이며, 태평양 시간으로 2027년 3월 1일부터 6배입니다. 포함 사용량 배율은 이 기간에도 6배입니다. / Credit rates and speed eligibility for 6.2 Astra and Sol match the December 6 review. For eligible purchased credits and Enterprise pay-as-you-go usage, 6.2 Ultrafast costs 3× the same model’s Standard rate, rising to 6× on March 1, 2027, Pacific time. The included-usage multiplier stays at 6× throughout. |
+| [Business models and limits](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits) | 12월 7일은 주간 포함 사용량 2배 혜택을 받을 새 Business 워크스페이스의 문서상 생성 기한입니다. 대상 Standard·Premium 좌석의 혜택과 지원 모델 Fast의 Standard 요율은 각각 12월 31일까지 적용됩니다. / December 7 is the documented creation deadline for new Business workspaces to qualify for double weekly included usage. The allowance for eligible Standard and Premium seats and the Standard rate for Fast on supported models both run through December 31. |
+| [Official use cases](https://learn.chatgpt.com/use-cases/all) · [Published catalog](https://swhan0329.github.io/codex-101/use-cases.html) | 12개 컬렉션과 고유 사례 원문 121개를 12월 6일 점검본과 대조했습니다. 사례 목록과 본문은 같았고, 4개는 공식 목록에만 있습니다. 게시 사례 117개 중 영어 Starter prompt 복사 값 110개가 원문과 정확히 일치했고, 7개는 양쪽 모두 프롬프트가 없습니다. / Compared the 12 collections and 121 distinct case originals with the December 6 review. The list and case bodies matched, and four cases remain in the official catalog only. Of 117 published cases, 110 English Starter prompt copy values match the originals exactly, and seven have no prompt on either side. |
+| Review / 검수 | 확인한 모델·속도·요금·CLI·활용 사례 범위에서 가이드 수정이 필요한 변경을 찾지 못해 일일 기록만 추가했습니다. 제품 조작 절차와 화면 변경, 카탈로그 전체 한영 본문과 실제 복사 동작은 확인이 남았습니다. 소셜 원문 확인 미완료. / The review found no guide corrections in the checked model, speed, pricing, CLI, and use-case scope. Only the daily record was added. Product procedures, visual changes, full bilingual catalog prose, and actual clipboard behavior still need verification. Social originals not fully verified. |
+
 ## 2026-12-06
 부분 확인 / Partial review
 
