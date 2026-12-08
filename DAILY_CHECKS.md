@@ -4,6 +4,19 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-08
+부분 확인 / Partial review
+
+확인 시각 / Reviewed at: 2026-12-08 10:08 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Plugins](https://learn.chatgpt.com/docs/plugins#check-a-plugin-in-an-existing-codex-cloud-chat) · [Cloud environments](https://learn.chatgpt.com/docs/environments/cloud-environments#reuse-settings-from-a-running-task) | 12월 7일 점검본 이후 공식 문서에 실행 중인 Codex Cloud 대화의 플러그인 접근 범위가 추가됐습니다. 로컬과 Cloud는 공개 목록을 공유하며, Cloud는 현재 워크스페이스에서 해당 계정에 설치되고 활성화된 지원 플러그인을 쓸 수 있습니다. 로컬 전용 플러그인·파일·인증 정보·데스크톱 도구는 로컬 환경에 남습니다. / Since the December 7 review, the official docs have added guidance on plugin access in existing Codex Cloud chats. Local and Cloud chats share the public catalog. Cloud can use supported plugins installed and enabled for the account in the current workspace. Local-only plugins, files, credentials, and desktop tools stay in the local environment. |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) · [CLI 0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0) | 12월 7일과 같은 추천 순서(6.2 Astra·6.2 Sol·6.1 Terra·Luna)와 최신 정식 CLI 0.174.0을 확인했습니다. 대부분의 사용자에게 적용되는 Codex의 5.6 Sol·Terra 전환은 12월 23일부터 해당 대화에서 다음 메시지를 보낼 때 시작됩니다. / Confirmed the same recommendations (6.2 Astra, 6.2 Sol, 6.1 Terra, and Luna) and latest stable CLI 0.174.0 as on December 7. For most users, affected 5.6 Sol and Terra chats in Codex will switch models on the next message from December 23. |
+| [Pricing](https://learn.chatgpt.com/docs/pricing) · [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) · [Business limits](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits) | 12월 7일과 비교해 6.2 속도·크레딧 조건은 같습니다. 새 Business 워크스페이스의 주간 사용량 2배 혜택은 11월 23일~12월 7일 생성된 대상에 12월 31일까지 적용됩니다. 지원 모델의 Business Fast 한시 요율도 12월 31일까지 적용됩니다. / The 6.2 speed and credit terms match the December 7 review. Eligible new Business workspaces created November 23 through December 7 retain the double weekly allowance through December 31. The temporary Business Fast rate for supported models also runs through December 31. |
+| [Official use cases](https://learn.chatgpt.com/use-cases/all) · [Published catalog](https://swhan0329.github.io/codex-101/use-cases.html) | 12개 컬렉션과 고유 사례 121개 원문을 12월 7일 점검본과 대조했습니다. 목록과 본문은 같았고, 게시 사례 117개 중 영어 Starter prompt 110개가 원문 복사 값과 일치했습니다. 7개는 양쪽 모두 프롬프트가 없습니다. / Compared 12 collections and 121 distinct case originals with the December 7 review. The list and bodies matched. Of the 117 published cases, 110 English Starter prompts matched the official copy values, and seven had no prompt on either side. |
+| Review / 검수 | Cloud 플러그인 접근 범위를 가이드의 한영 설명에 반영했습니다. 새 제품 조작 절차와 화면 검수, 카탈로그 전체 한영 본문과 실제 복사 동작은 확인이 남았습니다. 소셜 원문 확인 미완료. / The bilingual guide now describes Cloud plugin access. New product steps and visual checks, full bilingual catalog prose, and actual clipboard behavior remain pending. Social originals not fully verified. |
+
 ## 2026-12-07
 부분 확인 / Partial review
 
