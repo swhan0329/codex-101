@@ -4,6 +4,19 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-09
+부분 확인 / Partial review
+
+확인 시각 / Reviewed at: 2026-12-09 10:05 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · [Dot email](https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email) | 12월 8일 점검본 이후 추가된 12월 8일 공지에서 닷 전용 이메일을 확인했습니다. Pro·Business에 전 세계 순차 배포 중이며 Plus는 추후 제공됩니다. Enterprise 미리보기에서는 기본적으로 꺼져 있고 관리자가 켤 수 있습니다. 받은편지함 연결 없이 이용할 수 있으며 계정 소유자만 닷에 이메일로 일을 맡길 수 있습니다. 닷은 소유자가 받는 사람이나 참조에 넣은 외부인에게도 답장할 수 있습니다. / The December 8 release note, added since the previous review, announces a dedicated email address for dots. Email is rolling out globally to Pro and Business, with Plus access planned. Enterprise preview access is off by default and admins can enable it. Dot email works without an inbox connection. Only the account owner can assign tasks by email, and the dot can also reply to external recipients the owner includes in To or Cc. |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) · [CLI 0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0) | 추천 순서(6.2 Astra·6.2 Sol·6.1 Terra·Luna)와 최신 정식 CLI 0.174.0은 12월 8일 점검과 같습니다. 공식 Models는 Codex의 6.2 Astra·Sol 기본 컨텍스트를 각각 272,000·500,000토큰으로 안내합니다. / The recommended order (6.2 Astra, 6.2 Sol, 6.1 Terra, and Luna) and latest stable CLI 0.174.0 match the December 8 review. Models documents default Codex context windows of 272,000 tokens for 6.2 Astra and 500,000 for 6.2 Sol. |
+| [Pricing](https://learn.chatgpt.com/docs/pricing) · [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) · [Business limits](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits) | 12월 8일과 비교해 확인한 속도·크레딧 조건은 같습니다. 지원 모델의 Business Fast 한시 요율은 12월 31일까지이며, Pro $200의 Ultrafast는 Codex의 6.2 Sol에만 해당합니다. / The reviewed speed and credit terms match the December 8 review. The temporary Business Fast rate for supported models runs through December 31. Ultrafast on Pro $200 applies only to 6.2 Sol in Codex. |
+| [Official use cases](https://learn.chatgpt.com/use-cases/all) · [Published catalog](https://swhan0329.github.io/codex-101/use-cases.html) | 12개 컬렉션과 고유 사례 121개 본문은 12월 8일 점검본과 같았습니다. 게시 사례 117개 가운데 영어 Starter prompt 110개가 원문 복사 값과 일치했고, 7개는 양쪽 모두 프롬프트가 없었습니다. / All 12 collections and 121 distinct case bodies matched the December 8 review. Of the 117 published cases, 110 English Starter prompts matched the official copy values and seven had no prompt on either side. |
+| Review / 검수 | 닷 이메일 제공 조건과 답장 수신자 범위를 한영 가이드에 반영했습니다. 제품 설정 절차·화면, 카탈로그 전체 한영 본문과 실제 복사 동작은 확인이 남았습니다. 소셜 원문 확인 미완료. / The bilingual guide now covers dot email availability and who can receive replies. Product setup steps and screens, full bilingual catalog prose, and actual clipboard behavior still need verification. Social originals not fully verified. |
+
 ## 2026-12-08
 부분 확인 / Partial review
 
