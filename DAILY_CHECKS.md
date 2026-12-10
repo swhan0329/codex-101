@@ -4,6 +4,20 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-10
+부분 확인 / Partial review
+
+확인 시각 / Reviewed at: 2026-12-10 10:08 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Changelog](https://learn.chatgpt.com/docs/changelog) · [Codex CLI 0.175.0](https://github.com/openai/codex/releases/tag/rust-v0.175.0) | 12월 9일 점검에서 확인한 0.174.0 이후, 같은 날 공식 0.175.0이 공개됐습니다. ChatGPT 로그인으로 codex exec --cloud에서 Cloud 작업을 비대화형으로 시작·재개하고 JSON으로 결과를 받을 수 있습니다. 기존 codex cloud와 codex apply는 제거됐으며, -c와 --config는 레거시 키로 제한됩니다. / Codex CLI 0.175.0 shipped on December 9 after the prior review recorded 0.174.0. With ChatGPT sign-in, codex exec --cloud can start or resume Cloud tasks non-interactively and stream results as JSON. The release removes codex cloud and codex apply and limits -c and --config to legacy keys. |
+| [Models](https://learn.chatgpt.com/docs/models) · [Pricing](https://learn.chatgpt.com/docs/pricing) · [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) · [Business limits](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits) | 12월 9일과 비교해 추천 순서(6.2 Astra·6.2 Sol·6.1 Terra·Luna), Codex 기본 컨텍스트(6.2 Astra 272,000·6.2 Sol 500,000토큰), 확인한 속도·요율 조건이 같습니다. 지원 모델의 Business Fast 한시 요율은 12월 31일까지이며, Pro $200의 Ultrafast는 Codex의 6.2 Sol에만 해당합니다. / The reviewed recommendations (6.2 Astra, 6.2 Sol, 6.1 Terra, and Luna), default Codex context windows (272,000 tokens for 6.2 Astra and 500,000 for 6.2 Sol), and speed and pricing terms match the December 9 review. The temporary Business Fast rate for supported models runs through December 31. On Pro $200, Ultrafast applies only to 6.2 Sol in Codex. |
+| [Dot email](https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email) | 12월 9일 점검 이후 도움말에 Business 워크스페이스 공용 이메일 도메인 설명이 추가됐습니다. 워크스페이스 소유자가 도메인의 워크스페이스 식별자를 줄이면 기존 주소는 계속 작동하고 같은 닷의 주소가 하나 더 생깁니다. / Since the December 9 review, the help article added details about the shared email domain in Business workspaces. If the owner shortens the workspace identifier in that domain, the original address keeps working and the same dot gets an additional address. |
+| [Cloud environments](https://learn.chatgpt.com/docs/environments/cloud-environments) | 12월 9일에 확인한 공식 문서는 송신 IP 범위 목록을 안내했습니다. 현재 문서는 외부 서비스의 IP 허용 목록에 관해 OpenAI 담당 팀 또는 지원팀에 문의하고 서비스의 인증·권한 제어를 유지하라고 안내합니다. / The official documentation reviewed on December 9 pointed to an egress IP feed. The current guide directs readers to their OpenAI account team or Support for external-service IP allowlists and says to keep the service’s authentication and authorization controls in place. |
+| [Official use cases](https://learn.chatgpt.com/use-cases/all) · [Published catalog](https://swhan0329.github.io/codex-101/use-cases.html) | 12개 컬렉션과 고유 사례 121개 본문은 12월 9일 점검본과 같았습니다. 게시 사례 117개 가운데 영어 Starter prompt 110개가 공식 복사 값과 일치했고, 7개는 양쪽 모두 프롬프트가 없었습니다. / All 12 collections and 121 distinct case bodies matched the December 9 review. Of the 117 published cases, 110 English Starter prompts matched the official copy values and seven had no prompt on either side. |
+| Review / 검수 | CLI 0.175.0과 Business 닷 이메일 주소 변경 조건을 한영 가이드에 반영했습니다. 제품 설정 절차·화면과 카탈로그 전체 한영 본문·실제 복사 동작은 확인이 남았습니다. 소셜 원문 확인 미완료 / The bilingual guide covers CLI 0.175.0 and Business dot email address behavior. Product setup steps and screens, full bilingual catalog prose, and actual clipboard behavior still need verification. Social originals not fully verified. |
+
 ## 2026-12-09
 부분 확인 / Partial review
 
