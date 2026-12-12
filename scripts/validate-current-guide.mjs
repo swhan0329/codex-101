@@ -6,7 +6,7 @@ const html = fs.readFileSync(new URL('index.html', root), 'utf8');
 const source = fs.readFileSync(new URL('i18n.js', root), 'utf8');
 const context = {};
 vm.runInNewContext(`${source}\n;globalThis.copy = translations`, context);
-const models = ['gpt-6.2-astra', 'gpt-6.2-sol', 'gpt-6.1-terra', 'gpt-6-luna'];
+const models = ['gpt-6.3-astra', 'gpt-6.2-sol', 'gpt-6.1-terra', 'gpt-6-luna'];
 const cards = html.split('class="model-grid recommended-models"')[1].split('<details')[0];
 for (const model of models) assert.ok(cards.includes(`codex -m ${model}`), `Missing current recommendation: ${model}`);
 assert.ok(!cards.includes('codex -m gpt-6-astra<'));
