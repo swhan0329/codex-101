@@ -4,6 +4,19 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-13
+부분 확인 / Partial review
+
+확인 시각 / Reviewed at: 2026-12-13 10:06 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Changelog](https://learn.chatgpt.com/docs/changelog) · [Codex CLI 0.177.4](https://github.com/openai/codex/releases/tag/rust-v0.177.4) · [OpenAI 변경 원문 / OpenAI patch](https://github.com/openai/codex/pull/67501) | 12월 12일 점검에서 확인한 0.177.3 이후 정식 0.177.4가 공개됐습니다. 공식 변경 기록은 12월 12일자로 표시하고, 공개 시각은 12월 13일 06:59 KST입니다. 이번 패치는 모델 목록이 바뀌거나 예측에 다른 모델을 쓸 때 입력 예측이 실패할 수 있던 문제를 수정합니다. / Stable 0.177.4 follows 0.177.3 from the December 12 review. The official changelog dates it December 12. It was published December 13 at 06:59 KST. The patch fixes a composer prediction failure that could occur when the model catalog changed or a prediction used a different model. |
+| [Models](https://learn.chatgpt.com/docs/models) · [Pricing](https://learn.chatgpt.com/docs/pricing) · [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) · [Work and Codex](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) | 12월 12일과 비교해 추천 순서(6.3 Astra·6.2 Sol·6.1 Terra·Luna)와 두 대표 모델의 Codex 기본 컨텍스트(272,000·500,000토큰)는 같습니다. 6.3 Astra의 Standard 크레딧은 100만 토큰당 입력 200·캐시 입력 10·출력 1,000으로 유지되며, ChatGPT 로그인 CLI에서 이 모델을 쓰는 최소 버전은 0.177.1입니다. / The recommendation order (6.3 Astra, 6.2 Sol, 6.1 Terra, and Luna) and the two lead models’ default Codex context windows (272,000 and 500,000 tokens) match December 12. The 6.3 Astra Standard rate remains 200 input, 10 cached-input, and 1,000 output credits per million tokens. CLI with ChatGPT sign-in still requires at least 0.177.1 to use this model. |
+| [Official use cases](https://learn.chatgpt.com/use-cases/all) · [Published catalog](https://swhan0329.github.io/codex-101/use-cases.html) | 고유 사례 121개와 컬렉션 12개 본문이 12월 12일 점검본과 같았습니다. 게시 사례 117개 중 영어 Starter prompt 110개가 공식 복사 값과 일치했고 7개는 양쪽 모두 프롬프트가 없었습니다. / The bodies of 121 distinct cases and 12 collections matched the December 12 review. Of 117 published cases, 110 English Starter prompts matched the official copy values and seven had no prompt on either side. |
+| [VB Srivastav](https://x.com/reach_vb/status/2131871770730795488) | VB는 6.3 Astra를 사용한 경험에서 성공 기준, 검증 방법, 모델이 독립적으로 결정할 범위를 함께 제시하라고 제안했습니다. 페이지네이션 예시에서는 API 계약을 유지하면서 쿼리 변경을 허용하고, 수정 전에는 실패하고 수정 후에는 통과하는 테스트를 요청합니다. / Drawing on his experience with 6.3 Astra, VB suggests specifying success criteria, how to verify them, and what the model can decide on its own. His pagination example allows query changes, keeps the API contract, and asks for a test that fails before the fix and passes after it. |
+| Review / 검수 | CLI 릴리스 안내를 한영 가이드에 반영했습니다. 제품 조작 절차와 화면, 카탈로그 전체 한영 설명과 실제 복사 동작은 확인이 남았습니다. 소셜 원문 확인 미완료 / The bilingual guide covers the CLI release. Product procedures and visuals, full bilingual catalog prose, and actual clipboard behavior still need verification. Social originals not fully verified. |
+
 ## 2026-12-12
 부분 확인 / Partial review
 
