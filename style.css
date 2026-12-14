@@ -7216,6 +7216,16 @@ html[data-theme="light"] body[data-page="home"] .connection-path-ssh {
 /* Actual exported screens: retain the source aspect ratio and allow full-size viewing. */
 body[data-page="home"] .screenshot-evidence-grid { align-items: start; }
 body[data-page="home"] .screenshot-evidence a { display: block; min-width: 0; }
+/* Percent insets keep each callout aligned with the control at any image size. */
+.screenshot-evidence .screen-focus { position: relative; }
+.screenshot-evidence .screen-focus::after {
+    content: "";
+    position: absolute;
+    inset: var(--screen-inset);
+    border: 2px solid #ff6b64;
+    border-radius: 6px;
+    pointer-events: none;
+}
 body[data-page="home"] .screenshot-evidence img {
     width: 100%; height: auto; aspect-ratio: auto; max-height: 620px;
     object-fit: contain; margin: 0 auto; box-shadow: none;
