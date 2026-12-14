@@ -4,6 +4,19 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-14
+부분 확인 / Partial review
+
+확인 시각 / Reviewed at: 2026-12-14 10:05 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) · [CLI 0.177.4](https://github.com/openai/codex/releases/tag/rust-v0.177.4) · [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) · [Pricing](https://learn.chatgpt.com/docs/pricing) | 12월 13일과 비교해 추천 순서(6.3 Astra·6.2 Sol·6.1 Terra·Luna), 최신 정식 CLI 0.177.4, 6.3 Astra의 Codex 기본 컨텍스트 272,000토큰이 같습니다. 6.3 Astra Fast의 기본 배율은 Standard의 2배이며 지원 모델의 Business Fast 한시 요율은 12월 31일까지입니다. / Compared with December 13, the recommendation order (6.3 Astra, 6.2 Sol, 6.1 Terra, and Luna), latest stable CLI (0.177.4), and 6.3 Astra's default 272,000-token Codex context are unchanged. The baseline 6.3 Astra Fast multiplier is 2× Standard, and the temporary Business Fast rate for supported models runs through December 31. |
+| [Audio Understanding](https://help.openai.com/en/articles/20001743-analyze-uploaded-audio-with-audio-understanding) · [Video Understanding](https://help.openai.com/en/articles/20001708-analyze-uploaded-videos-with-video-understanding) | 6.3 Astra의 오디오·영상 분석은 Work와 Codex의 적격 Plus·Pro·Business·Enterprise 사용자에게 제공되며 앱과 워크스페이스에 따라 접근 범위가 다릅니다. 공식 영상 도움말은 MP4·WebM과 파일당 최대 512MB를 안내하고, 임시 채팅과 Lockdown Mode에서는 영상 분석을 지원하지 않는다고 명시합니다. / Audio and video analysis with 6.3 Astra is available to eligible Plus, Pro, Business, and Enterprise users in Work and Codex. Access varies by client and workspace. The video help article lists MP4 and WebM up to 512 MB per file and excludes Temporary Chat and Lockdown Mode. |
+| [Official use cases](https://learn.chatgpt.com/use-cases/all) · [Published catalog](https://swhan0329.github.io/codex-101/use-cases.html) | 고유 사례 121개와 컬렉션 12개의 본문이 12월 13일 점검본과 같았습니다. 게시 사례 117개 중 110개의 영어 Starter prompt가 공식 복사 값과 일치했고 7개는 양쪽 모두 없었습니다. / The bodies of 121 distinct cases and 12 collections matched the December 13 review. Of the 117 published cases, 110 English Starter prompts matched the official copy values and seven had no prompt on either side. |
+| [VB Srivastav](https://x.com/reach_vb/status/2132131434362023943) | VB는 Astra·Sol 자동화를 6.3 Astra로 옮긴 경험을 공유하며, 기존 시스템 프롬프트와 추론 강도로 시작하고 이전 실행을 평가 사례로 만든 뒤 불필요한 지시를 하나씩 걷어 내며 영향을 측정하라고 제안했습니다. / In his Astra and Sol automation migration to 6.3 Astra, VB suggests starting with the existing system prompt and reasoning effort, turning earlier runs into evaluations, and measuring the effect of removing one unnecessary instruction at a time. |
+| Review / 검수 | 오디오·영상 분석의 제공 범위를 한영 모델 안내에 반영했습니다. 제품 조작 절차와 화면, 전체 카탈로그의 한영 설명과 실제 복사 동작은 확인이 남았습니다. 소셜 원문 확인 미완료 / The bilingual model guide now lists audio and video analysis eligibility. Product procedures and visuals, full bilingual catalog prose, and actual clipboard behavior still need verification. Social originals not fully verified. |
+
 ## 2026-12-13
 부분 확인 / Partial review
 
