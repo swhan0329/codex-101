@@ -4,6 +4,20 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-15
+부분 확인 / Partial review
+
+확인 시각 / Reviewed at: 2026-12-15 10:06 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Changelog](https://learn.chatgpt.com/docs/changelog) · [Chat and Work](https://learn.chatgpt.com/docs/whats-new/chat-and-work) · [ChatGPT model availability](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt) | 12월 14일 공식 발표에서 Work 도구가 ChatGPT의 같은 대화로 통합되는 변경을 확인했습니다. 웹·데스크톱·모바일에서 Pro부터 순차 배포하며 일부 Plus·Pro 사용자와 Business 워크스페이스에는 이미 제공됩니다. Enterprise는 관리자 역할별 설정이 가능한 베타로 시작할 예정입니다. Codex는 데스크톱 앱에서 별도로 유지됩니다. / The December 14 announcement brings Work tools into the same ChatGPT conversation. The staged rollout starts with Pro on web, desktop, and mobile. Some Plus and Pro users and Business workspaces already have access. Enterprise is planned to start with an admin-controlled beta by role. Codex remains separate in the desktop app. |
+| [Models](https://learn.chatgpt.com/docs/models) · [Pricing](https://learn.chatgpt.com/docs/pricing) · [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) · [CLI 0.177.4](https://github.com/openai/codex/releases/tag/rust-v0.177.4) | 12월 14일 점검과 추천 모델 네 개와 정식 CLI 0.177.4는 같습니다. 통합 적용 계정의 Plus·Pro·Business는 ChatGPT와 Codex의 포함 사용량을 공유합니다. Instant 텍스트 답변은 제외되며 높은 추론으로 전환하거나 이미지를 생성한 단계는 포함됩니다. 통합 ChatGPT의 기본 6.2 Sol은 Standard를 사용합니다. ChatGPT의 6.2 Sol Work와 Codex의 6.2 Sol은 같은 Standard 토큰 요율을 적용합니다. / The four recommendations and stable CLI 0.177.4 match the December 14 review. Plus, Pro, and Business accounts with the unified experience share included usage between ChatGPT and Codex. Instant text replies are excluded. Steps that switch to higher reasoning or generate images count. The default 6.2 Sol in unified ChatGPT uses Standard speed. 6.2 Sol Work in ChatGPT and 6.2 Sol in Codex have the same Standard token rates. |
+| [Skydive](https://learn.chatgpt.com/docs/features/skydive) | 12월 14일 공개된 Skydive는 macOS 데스크톱 앱에서 음성·텍스트로 앱을 조작하는 기능이며 순차 배포 중입니다. 출시 시 Pro는 지원 지역 중 EEA·영국·스위스를 제외하며, Business는 지원 지역의 Premium 좌석이 대상입니다. / Announced on December 14, Skydive is rolling out on the macOS desktop app for voice or text control. At launch, Pro access excludes the EEA, the UK, and Switzerland, while Business access is for Premium seats in supported regions. |
+| [Official use cases](https://learn.chatgpt.com/use-cases/all) · [Inbox](https://learn.chatgpt.com/use-cases/manage-your-inbox) · [Dependency review](https://learn.chatgpt.com/use-cases/manage-supply-chain-risk-in-cicd) | 고유 사례 121개와 컬렉션 12개를 확인했습니다. 게시 사례 117개 중 영어 Starter prompt 109개가 공식 복사 값과 일치했고 7개는 양쪽 모두 없었습니다. 나머지 1개인 받은메일함 프롬프트의 ChatGPT 명칭을 한영으로 맞췄고, 공급망 사례 요약에 PR의 npm 의존성 변경 검사 범위를 반영했습니다. / We checked 121 distinct cases and 12 collections. Among the 117 published cases, 109 English Starter prompts initially matched the official copy values and seven had no prompt on either side. We corrected the ChatGPT name in both versions of the remaining inbox prompt and updated the supply-chain summary to specify npm dependency changes in pull requests. |
+| [OpenAI Developers · Thomas Ricouard](https://developers.openai.com/blog/building-afterlight-with-astra) | 12월 13일 글에서 Ricouard는 GPT-6.3 Astra가 Persistent로 작업하는 동안 브라우저 시안을 직접 확인하고 조명·재질에 대한 피드백을 보냈습니다. 한 프로젝트에서 보고한 작업 방식입니다. / In his December 13 article, Ricouard describes inspecting an early browser scene and giving feedback on lighting and materials while GPT-6.3 Astra continued in Persistent mode. He reports what he did on one project. |
+| Review / 검수 | 한영 가이드의 통합 적용 범위·모델·사용량·속도 안내와 사례 두 건을 갱신했습니다. 새로운 제품 화면과 조작 절차, 전체 카탈로그 한영 설명과 실제 복사 동작은 확인이 남았습니다. 소셜 원문 확인 미완료 / The bilingual guide covers the unified rollout, model access, usage, and speed, and two case entries were updated. New product screens and procedures, full bilingual catalog prose, and actual clipboard behavior still need verification. Social originals not fully verified. |
+
 ## 2026-12-14
 부분 확인 / Partial review
 
