@@ -4,6 +4,21 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-16
+부분 확인 / Partial review
+
+확인 시각 / Reviewed at: 2026-12-16 10:03 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Changelog](https://learn.chatgpt.com/docs/changelog) · [Codex CLI 0.178.0](https://github.com/openai/codex/releases/tag/rust-v0.178.0) · [CLI defaults](https://github.com/openai/codex/pull/67380) | 12월 15일 점검의 0.177.4 이후 정식 0.178.0이 12월 16일 KST에 공개됐습니다. 대화형 CLI의 적격 개인·Business 계정에서 모델을 지정하지 않은 새 대화는 GPT-6.3 Astra로 시작합니다. 추론 강도도 지정하지 않으면 기본값은 Light입니다. `codex exec resume`과 `codex exec fork`는 별도로 변경하지 않으면 저장된 모델·공급자·추론 강도를 유지합니다. / Stable CLI 0.178.0 shipped on December 16 KST after the December 15 review recorded 0.177.4. In the interactive CLI, eligible personal and Business accounts start new chats on GPT-6.3 Astra when no model is configured. Light is the default when no reasoning effort is configured either. The commands `codex exec resume` and `codex exec fork` retain the saved model, provider, and reasoning effort unless overridden. |
+| [Models](https://learn.chatgpt.com/docs/models) · [Pricing](https://learn.chatgpt.com/docs/pricing) · [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) | 12월 15일과 비교해 추천 순서(6.3 Astra, 6.2 Sol, 6.1 Terra, Luna)와 Codex 기본 컨텍스트(6.3 Astra 272,000토큰, 6.2 Sol 500,000토큰)는 같습니다. 통합 ChatGPT의 기본 6.2 Sol은 Standard를 사용하며, Business의 지원 모델 Fast 한시 요율은 12월 31일까지입니다. / Compared with December 15, the recommendation order (6.3 Astra, 6.2 Sol, 6.1 Terra, and Luna) and default Codex contexts (272,000 tokens for 6.3 Astra and 500,000 for 6.2 Sol) are unchanged. The default 6.2 Sol in unified ChatGPT uses Standard speed, and the temporary Business Fast rate for supported models runs through December 31. |
+| [Official use cases](https://learn.chatgpt.com/use-cases/all) · [Published catalog](https://swhan0329.github.io/codex-101/use-cases.html) | 공식 고유 사례 121개와 컬렉션 12개의 본문은 12월 15일 점검본과 일치했습니다. 게시 사례 117개 중 영어 Starter prompt 110개가 공식 복사 값과 일치했고, 7개는 양쪽 모두 프롬프트가 없었습니다. / The bodies of all 121 distinct official cases and 12 collections matched the December 15 review. Of the 117 published cases, 110 English Starter prompts matched the official copy values and seven had no prompt on either side. |
+| [Eric Provencher · High Steel](https://x.com/pvncher/status/2132910079196426255) · [Optimization tip](https://x.com/pvncher/status/2132941147471253768) | Provencher는 6.3 Astra로 WebGPU 데모를 다시 만들었다고 공유했습니다. 별도 글에서는 오버드로와 메모리 할당처럼 비용이 큰 항목을 찾아 구체적인 최적화 대상으로 주라고 제안했습니다. / Provencher reports using 6.3 Astra to reimagine a WebGPU demo. In a separate post he suggests identifying expensive operations, such as overdraw or memory allocations, and giving Astra specific optimization targets. |
+| Review / 검수 | 최신 CLI 버전과 Astra 기본값 적용 조건을 한영 가이드에 반영했습니다. 새로운 제품 화면과 조작 절차, 전체 카탈로그 한영 설명과 실제 복사 동작은 확인이 남았습니다. / The bilingual guide covers the latest CLI version and eligibility for the Astra default. New product screens and procedures, full bilingual catalog prose, and actual clipboard behavior still need verification. |
+
+소셜 원문 확인 미완료 / Social originals not fully verified
+
 ## 2026-12-15
 부분 확인 / Partial review
 
