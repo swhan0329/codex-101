@@ -4,6 +4,20 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-17
+부분 확인 / Partial review
+
+확인 시각 / Reviewed at: 2026-12-17 10:01 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Chat and Work](https://learn.chatgpt.com/docs/whats-new/chat-and-work) · [Current availability and limits](https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt) · [Enterprise and Edu access](https://help.openai.com/en/articles/11165333-chatgpt-enterprise-and-edu-models-and-limits) | 12월 16일 기록 이후 다시 읽은 도움말은 Pro와 적격 셀프서비스 Business의 통합 적용을 명시합니다. Plus는 웹·데스크톱·모바일에 순차 배포 중입니다. 통합 미리보기가 제공되는 Enterprise·Edu에서는 소유자가 베타를 켜고 이용 범위를 정할 수 있으며 기존 Work 권한이 적용됩니다. 공유 사용량은 Pro, 적격 Business의 Standard·Premium 좌석, 적용된 Plus가 대상입니다. Instant 텍스트 답변은 제외되며 높은 추론·이미지 생성·음성·딥 리서치는 한도를 사용할 수 있습니다. / The Help Center now specifies that Chat and Work are together on Pro and in eligible self-serve Business workspaces. Plus is rolling out on web, desktop, and mobile. Where the preview is offered in Enterprise or Edu, owners can enable it and choose who gets access. Existing Work permissions still apply. Shared usage applies to Pro, eligible Business Standard and Premium seats, and Plus accounts with shared usage. Instant text replies are exempt. Higher reasoning, image generation, Voice, and deep research can use the allowance. |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) · [Codex CLI 0.178.0](https://github.com/openai/codex/releases/tag/rust-v0.178.0) · [Plus, Pro and Business rate card](https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business) · [Enterprise and Edu rate card](https://help.openai.com/en/articles/11481834-chatgpt-rate-card-for-enterprise-and-edu-credit-based-pricing) | 12월 16일과 비교해 권장 모델 순서(6.3 Astra, 6.2 Sol, 6.1 Terra, Luna)와 최신 정식 CLI 0.178.0은 같습니다. Plus·Pro·Business 요율표에서 6.3 Astra Standard가 100만 토큰당 입력 200·캐시 입력 10·출력 1,000크레딧이며, Business Standard·Premium의 지원 모델 Fast 한시 요율이 12월 31일까지 적용되는 점을 확인했습니다. / The model order (6.3 Astra, 6.2 Sol, 6.1 Terra, and Luna) and latest stable CLI version (0.178.0) match the December 16 review. The Plus, Pro, and Business rate card lists 6.3 Astra Standard at 200 input, 10 cached-input, and 1,000 output credits per million tokens and confirms the temporary Fast rate on supported models for Business Standard and Premium through December 31. |
+| [Official use cases](https://learn.chatgpt.com/use-cases/all) · [Published catalog](https://swhan0329.github.io/codex-101/use-cases.html) | 공식 사례 고유 URL 121개와 컬렉션 12개의 본문은 12월 16일 점검본과 일치했습니다. 게시 사례 117개 중 영어 Starter prompt 110개가 공식 복사 값과 일치했고 7개는 양쪽에 없었습니다. / The bodies of 121 distinct official cases and 12 collections matched the December 16 review. Of the 117 published cases, 110 English Starter prompts matched the official copy values and seven had no prompt on either side. |
+| Review / 검수 | 통합 배포·공유 사용량과 데스크톱 기본값 안내, 요율 출처를 한영 가이드에 반영했습니다. 제품 화면·조작 절차와 카탈로그 전체 한영 설명·실제 복사 동작은 확인이 남았습니다. / The bilingual guide covers the current rollout, shared usage, desktop defaults, and rate-card sources. Product screens and procedures, full bilingual catalog prose, and actual clipboard behavior still need verification. |
+
+소셜 원문 확인 미완료 / Social originals not fully verified
+
 ## 2026-12-16
 부분 확인 / Partial review
 
