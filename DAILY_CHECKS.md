@@ -4,6 +4,21 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-18
+부분 확인 / Partial review
+
+확인 시각 / Reviewed at: 2026-12-18 09:58 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Changelog](https://learn.chatgpt.com/docs/changelog) · [Codex CLI 0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) | 12월 17일 점검의 0.178.0 이후 12월 18일 KST에 정식 0.179.0이 공개됐습니다. sandbox 밖의 명령 재시도에 별도 승인을 요구하고 심볼릭 링크를 통한 디렉터리 접근에도 읽기 전용 제한을 유지합니다. / Stable CLI 0.179.0 was released on December 18 KST, following the December 17 review of 0.178.0. It requires fresh approval for command retries outside the sandbox and preserves read-only restrictions when accessing directories through symlinks. |
+| [Permission modes](https://learn.chatgpt.com/docs/permission-modes) · [Config reference](https://learn.chatgpt.com/docs/config-file/config-reference) · [Alexander Embiricos](https://x.com/embirico/status/2133269926370849019) | Embiricos가 12월 17일 KST에 기본 자동 검토를 소개했습니다. 공식 문서상 데스크톱 Codex 기본값은 사용자가 승인 설정을 선택하지 않았고 적용되는 워크스페이스 승인 정책도 없을 때 Approve for me입니다. CLI는 설정 또는 정책에 재정의가 없으면 사용자 검토가 기본입니다. / Embiricos announced default automatic review on December 17 KST. The documentation specifies that desktop Codex defaults to Approve for me when no user choice or workspace approval policy applies. The CLI defaults to manual review unless overridden by configuration or policy. |
+| [Models](https://learn.chatgpt.com/docs/models) · [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) · [Pricing](https://learn.chatgpt.com/docs/pricing) · [Codex plan usage](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) | 12월 17일 대비 추천 순서(6.3 Astra·6.2 Sol·6.1 Terra·Luna)와 기본 컨텍스트(6.3 Astra 272,000, 6.2 Sol 500,000토큰)는 같습니다. Business 지원 모델 Fast 한시 요율은 12월 31일까지입니다. 도움말은 공유 사용량 적용 계정의 Codex Sites 제작·편집도 공유 한도에서 차감된다고 명시합니다. / Compared with December 17, the recommendation order (6.3 Astra, 6.2 Sol, 6.1 Terra, and Luna) and default contexts (272,000 tokens for 6.3 Astra, 500,000 for 6.2 Sol) are unchanged. The temporary Business Fast rate for supported models runs through December 31. The plan help article clarifies that building or editing Sites in Codex draws from the shared allowance where applicable. |
+| [Official use cases](https://learn.chatgpt.com/use-cases/all) · [Published catalog](https://swhan0329.github.io/codex-101/use-cases.html) | 고유 사례 121개와 컬렉션 12개의 본문이 12월 17일과 일치했습니다. 게시 사례 117개 가운데 영어 Starter prompt 110개는 공식 복사 값과 정확히 일치했고 7개는 양쪽 모두 없었습니다. / All 121 distinct official case bodies and 12 collection bodies matched the December 17 review. Of 117 published cases, 110 English Starter prompts exactly matched the official copy values and seven had no prompt on either side. |
+| Review / 검수 | CLI·승인 기본값·Sites 사용량 사실 안내를 한영 가이드에 반영했습니다. 제품 화면과 조작 절차, 카탈로그 전체 한영 설명과 실제 복사 동작의 검증은 남았습니다. / The bilingual guide reflects current CLI, approval defaults, and Sites usage facts. Product screens and procedures, full bilingual catalog prose, and actual clipboard behavior still need verification. |
+
+소셜 원문 확인 미완료 / Social originals not fully verified
+
 ## 2026-12-17
 부분 확인 / Partial review
 
