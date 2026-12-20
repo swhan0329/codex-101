@@ -4,6 +4,20 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-20
+부분 확인 / Partial review
+
+확인 시각 / Reviewed at: 2026-12-20 10:05 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Models](https://learn.chatgpt.com/docs/models#gpt-55-retirement) · [Workspace model availability](https://learn.chatgpt.com/docs/enterprise/workspace-model-availability#prepare-for-the-gpt-55-retirement) | 현재 공식 전환 안내는 ChatGPT 로그인 Codex에서 종료된 GPT-5.5의 대체 모델로 적격 Plus·Pro·Business·Enterprise·Edu에 6.2 Sol(gpt-6.2-sol), Free·Go에 데스크톱 Luna(gpt-6-luna)를 권합니다. Enterprise·Edu의 6.2 Sol은 관리자 활성화가 필요하며 사용자·클라이언트별 접근을 확인해야 합니다. 가이드의 기존 6.1 Sol 추천을 교정했습니다. API 키 세션과 과거 종료 기록은 그대로입니다. / The current official migration guidance for retired GPT-5.5 in ChatGPT-authenticated Codex recommends 6.2 Sol (gpt-6.2-sol) for eligible Plus, Pro, Business, Enterprise, and Edu users, and Luna (gpt-6-luna) in the desktop app for Free and Go. In Enterprise and Edu, 6.2 Sol requires administrator enablement, and access must be checked for each user and client. The guide now replaces its earlier 6.1 Sol recommendation. The API-key scope and historical retirement record are unchanged. |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) · [Codex CLI 0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) · [Pricing](https://learn.chatgpt.com/docs/pricing) · [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) | 12월 19일과 비교해 공식 Models와 Changelog 본문은 같습니다. 추천 모델 순서(6.3 Astra·6.2 Sol·6.1 Terra·Luna), Astra·Sol 기본 컨텍스트(272,000·500,000토큰)와 설정 최대 872,000토큰, 최신 정식 CLI 0.179.0은 유지됩니다. 6.3 Astra 및 6.2 Astra·Sol의 Fast 기본 사용량 배율은 2배이며 Business의 지원 모델 한시 요율은 12월 31일까지 Standard와 같습니다. / The official Models and Changelog bodies match December 19. Model recommendations (6.3 Astra, 6.2 Sol, 6.1 Terra, and Luna), Astra and Sol default contexts (272,000 and 500,000 tokens) and configurable maximum of 872,000 tokens, and stable CLI 0.179.0 remain current. The standard Fast usage multiplier for 6.3 Astra and 6.2 Astra and Sol is 2×, with the temporary Business rate for supported models matching Standard through December 31. |
+| [Official use cases](https://learn.chatgpt.com/use-cases/all) · [Published catalog](https://swhan0329.github.io/codex-101/use-cases.html) | 공식 고유 사례 121개와 컬렉션 12개 본문은 12월 19일과 일치합니다. 게시 117개 중 영어 Starter prompt 110개가 공식 복사 값과 정확히 일치했고 7개는 양쪽 모두 없었습니다. 공식 목록에만 있는 기존 4개 사례를 확인했습니다. / The bodies of 121 distinct official cases and 12 collections match the December 19 review. Of 117 published cases, 110 English Starter prompts exactly match the official copy values and seven have no prompt on either side. Four previously identified cases are in the official listing only. |
+| Review / 검수 | GPT-5.5 대체 모델과 접근 조건을 기존 한영 가이드에 교정했습니다. 실제 제품 UI·화면·조작 절차, 전체 카탈로그 한영 설명과 실제 복사 동작은 확인이 남았습니다. / Corrected the GPT-5.5 replacement model and access conditions in the existing bilingual guide. Actual product UI, screenshots and procedures, full bilingual catalog prose, and actual clipboard behavior remain pending. |
+
+소셜 원문 확인 미완료 / Social originals not fully verified
+
 ## 2026-12-19
 부분 확인 / Partial review
 
