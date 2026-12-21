@@ -4,6 +4,20 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-21
+부분 확인 / Partial review
+
+확인 시각 / Reviewed at: 2026-12-21 10:03 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Models](https://learn.chatgpt.com/docs/models#gpt-56-sol-and-terra-retirement) · [Model Release Notes](https://help.openai.com/en/articles/9624314-model-release-notes) | 11월 23일 발표는 12월 23일을 Chat의 GPT-5.6 Sol 및 Work·Codex의 GPT-5.6 Sol·Terra 종료 목표일로 명시했습니다. 대부분의 Codex 사용자는 12월 2일부터 두 모델을 새로 선택할 수 없고, 12월 23일부터 전환 대상 대화에 다음 메시지를 보내면 각각 6.2 Sol·6.1 Terra로 바뀝니다. 이전 가이드의 Codex 전환 안내에 Chat·Work 종료 예정 범위를 명시했습니다. Daybreak Blue의 5.6 Sol, UAE 추론 상주 워크스페이스의 5.6 Terra 및 Work·Codex의 5.6 Luna 예외는 유지됩니다. / The November 23 announcement targets December 23 for retirement of GPT-5.6 Sol in Chat and GPT-5.6 Sol and Terra in Work and Codex. Most Codex users have been unable to select either model since December 2. Starting December 23, the next message in an affected thread will switch them to 6.2 Sol and 6.1 Terra, respectively. The existing Codex migration note now specifies the planned Chat and Work retirement scope. Exceptions remain for 5.6 Sol via Daybreak Blue, 5.6 Terra in UAE inference-residency workspaces, and 5.6 Luna in Work and Codex. |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) · [CLI 0.179.0](https://github.com/openai/codex/releases/tag/rust-v0.179.0) · [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) · [Pricing](https://learn.chatgpt.com/docs/pricing) | 12월 20일과 비교해 Models와 Changelog 본문은 동일합니다. 추천 순서는 6.3 Astra·6.2 Sol·6.1 Terra·Luna, 최신 정식 CLI는 0.179.0입니다. 6.3 Astra·6.2 Sol의 Codex 컨텍스트 기본값은 각각 272,000·500,000토큰이며 설정 최대값은 872,000토큰입니다. 지원 모델의 Fast 한시 Business 요율은 12월 31일까지 Standard와 같습니다. / The Models and Changelog bodies match the December 20 review. The recommended order is 6.3 Astra, 6.2 Sol, 6.1 Terra, and Luna, with CLI 0.179.0 the latest stable release. Codex default context sizes for 6.3 Astra and 6.2 Sol are 272,000 and 500,000 tokens, respectively, with a configurable maximum of 872,000. The temporary Business Fast rate for supported models matches Standard through December 31. |
+| [Official use cases](https://learn.chatgpt.com/use-cases/all) · [Published catalog](https://swhan0329.github.io/codex-101/use-cases.html) | 12월 20일과 동일한 공식 고유 사례 121개와 컬렉션 12개 본문을 확인했습니다. 게시 사례 117개 중 110개의 영어 Starter prompt가 공식 복사 값과 정확히 일치했고 7개는 양쪽 모두 없었습니다. 공식 목록에만 있는 기존 4개 사례도 확인했습니다. / Reviewed the same 121 distinct official case bodies and 12 collections as on December 20. Of 117 published cases, 110 English Starter prompts exactly matched the official copy values and seven had no prompt on either side. Four previously identified cases remain in the official listing only. |
+| Review / 검수 | 기존 한영 가이드의 모델 종료 예정 범위 및 날짜를 사실 문구로 보완했습니다. 기존 제품 UI·화면·조작 절차, 카탈로그 전체 한영 설명과 실제 복사 동작 검수는 남았습니다. / Clarified the planned model retirement scope and dates in the existing bilingual guide. Existing product UI, screenshot and procedure review, full bilingual catalog prose, and actual clipboard verification remain pending. |
+
+소셜 원문 확인 미완료 / Social originals not fully verified
+
 ## 2026-12-20
 부분 확인 / Partial review
 
