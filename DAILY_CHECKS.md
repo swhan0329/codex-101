@@ -4,6 +4,19 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-25
+부분 확인 / Partial review
+소셜 원문 확인 미완료 / Social originals not fully verified
+
+확인 시각 / Reviewed at: 2026-12-25 10:01 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Codex plan usage](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) · [Business](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits) · [Enterprise and Edu](https://help.openai.com/en/articles/11165333-chatgpt-enterprise-and-edu-models-and-limits) · [Model release notes](https://help.openai.com/en/articles/9624314-model-release-notes) | 전날 확인한 12월 23일 모델 종료 공지에 이어 플랜별 예외를 검토했습니다. 추론 처리 지역이 UAE로 지정된 워크스페이스는 Work·Codex에서 당분간 GPT-5.6 Terra를 유지합니다. 기존 Codex 스레드에서 쓸 수 있어도 새 작업에서는 숨겨질 수 있습니다. Enterprise·Edu의 레거시 설정으로 종료 모델을 복원할 수 없습니다. 자체 API 키로 사용하는 Codex 세션은 이번 종료 대상에서 제외됩니다. / Following yesterday’s review of the December 23 retirement, we checked plan-specific exceptions. Workspaces with UAE inference residency keep GPT-5.6 Terra in Work and Codex for now. It may be hidden for new Codex tasks even when available in an existing thread. Enterprise and Edu legacy settings cannot restore retired models. Codex sessions using your own API key are unaffected. |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) · [Pricing](https://learn.chatgpt.com/docs/pricing) · [CLI 0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) | 전일과 같은 추천 모델은 6.3 Astra·6.2 Sol·6.1 Terra·Luna입니다. Astra와 Sol의 Codex 기본 컨텍스트는 각각 272,000·500,000토큰이며 최대 872,000토큰입니다. 12월 23일 CLI 0.180.0이 최신 정식 버전이며 지원 모델의 Business Fast에 12월 31일까지 Standard 요율이 적용됩니다. / Recommendations match yesterday’s list of 6.3 Astra, 6.2 Sol, 6.1 Terra and Luna. Astra and Sol default to 272,000 and 500,000 tokens in Codex respectively, with a maximum of 872,000. The December 23 CLI 0.180.0 remains the latest stable release. Business Fast uses the Standard rate on supported models through December 31. |
+| [Use cases](https://learn.chatgpt.com/use-cases) · [All use cases](https://learn.chatgpt.com/use-cases/all) | 공식 목록의 표시 수와 고유 URL은 모두 121개입니다. 사례 121개와 컬렉션 12개 본문은 전일과 일치합니다. 게시된 117개 중 110개의 영어 Starter prompt는 공식 복사 값과 일치하며 7개는 양쪽 모두 없습니다. 공식 사이트에만 있는 4개는 검수 대기 중입니다. / The official list shows 121 cases across 121 distinct URLs. All case bodies and 12 collection bodies match yesterday. Of 117 published cases, 110 English Starter prompts exactly match the official copy values and seven are absent on both sides. Four official-only cases await review. |
+| Review / 검수 | 모델 전환 예외와 접근 조건을 한영 가이드에 반영했습니다. 실제 제품 화면과 조작 절차, 사례의 전체 한영 설명 및 실제 복사 동작 검수는 남았습니다. / Updated the bilingual guide with model transition exceptions and access conditions. Product screens and procedures, full bilingual case descriptions and clipboard behavior still await review. |
+
 ## 2026-12-24
 부분 확인 / Partial review
 
