@@ -4,6 +4,19 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-26
+부분 확인 / Partial review
+소셜 원문 확인 미완료 / Social originals not fully verified
+
+확인 시각 / Reviewed at: 2026-12-26 10:03 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) · [Rate card](https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business) · [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) | 전일 가이드의 Pro $500 설명에 6.1 Sol과 6 Astra를 추가했습니다. 두 모델의 Ultrafast는 같은 모델의 Standard 대비 포함 사용량 8배, 구매 크레딧 6배입니다. 속도 문서의 Pro $200 설명은 Codex의 6.2 Sol로 한정하지만, Pro 비교표와 요금표는 ChatGPT의 6.2 Sol Work도 명시합니다. / We added 6.1 Sol and 6 Astra to yesterday’s Pro $500 coverage. Ultrafast on those models uses 8× the included allowance or 6× purchased credits relative to Standard on the same model. The speed guide limits its Pro $200 description to 6.2 Sol in Codex, while the Pro comparison and rate card also list 6.2 Sol Work in ChatGPT. |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) · [CLI 0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) · [Pricing](https://learn.chatgpt.com/docs/pricing) | 전일과 같은 추천 순서는 6.3 Astra, 6.2 Sol, 6.1 Terra, Luna입니다. 12월 23일 CLI 0.180.0이 최신 정식 버전입니다. Business Standard·Premium의 지원 모델은 12월 31일까지 Fast에 Standard 요율을 적용합니다. / Recommendations remain 6.3 Astra, 6.2 Sol, 6.1 Terra and Luna, in that order. CLI 0.180.0 from December 23 remains the latest stable release. Business Standard and Premium seats use Fast at the Standard rate on supported models through December 31. |
+| [Collections](https://learn.chatgpt.com/use-cases) · [All use cases](https://learn.chatgpt.com/use-cases/all) | 컬렉션 12개의 고유 사례 링크는 목록의 121개와 일치하며 본문도 전일과 같습니다. 게시한 117개 중 영어 Starter prompt 110개는 공식 복사 값과 일치하고 7개는 양쪽 모두 없습니다. 공식에만 있는 4개는 검수 대기 중입니다. / The 12 collections link to the same 121 distinct cases as the full list. Collection and case bodies match yesterday. Of 117 published cases, 110 English Starter prompts match the official copy values exactly and seven are absent on both sides. Four official-only cases await review. |
+| 검수 / Review | 한영 가이드의 Pro별 지원 모델과 사용량 배율을 수정했습니다. 실제 계정의 제공 여부, 기존 화면·절차, 사례 전체의 한영 설명과 실제 복사 동작은 검수 대기 중입니다. / We updated model eligibility and usage multipliers by Pro tier in both languages. Account availability, existing product screens and steps, full bilingual case descriptions and clipboard behavior still await review. |
+
 ## 2026-12-25
 부분 확인 / Partial review
 소셜 원문 확인 미완료 / Social originals not fully verified
