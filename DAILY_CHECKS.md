@@ -4,6 +4,19 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-27
+부분 확인 / Partial review
+소셜 원문 확인 미완료 / Social originals not fully verified
+
+확인 시각 / Reviewed at: 2026-12-27 10:04 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Pricing](https://learn.chatgpt.com/docs/pricing) · [Business rate card](https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business) | 전일 안내에 Fast의 모델별 차감 기준을 추가했습니다. 같은 모델의 Standard 대비 6.1 Terra와 6 Luna는 포함 사용량 2.5배, 구매 크레딧·Enterprise 종량제 2배입니다. Business Standard·Premium 좌석은 2026년 12월 31일까지 지원 모델의 포함 사용량과 워크스페이스 크레딧 모두 1배입니다. / We expanded yesterday’s Fast guidance. On 6.1 Terra and 6 Luna, Fast uses 2.5× the included allowance and 2× purchased credits or Enterprise pay-as-you-go relative to Standard on the same model. Through December 31, 2026, Business Standard and Premium seats use 1× for both included usage and workspace credits on supported models. |
+| [Speed](https://learn.chatgpt.com/docs/agent-configuration/speed) · [Pro tiers](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers) | 한영 가이드에 Ultrafast 추론 처리 지역을 명시했습니다. 6.2 Astra·6.2 Sol·6 Astra는 미국만, 6.1 Sol은 미국과 유럽경제지역(EEA)·스위스를 지원합니다. / Both languages now cover Ultrafast inference residency. 6.2 Astra, 6.2 Sol and 6 Astra support only the US. 6.1 Sol also supports the EEA and Switzerland. |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) · [CLI 0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) | 전일과 추천 순서(6.3 Astra, 6.2 Sol, 6.1 Terra, Luna)가 같습니다. 12월 23일 CLI 0.180.0이 최신 정식 릴리스이며 자동 승인 검토 기본값은 조건을 충족한 workspace-write 세션에 적용됩니다. / The recommended order matches yesterday’s guide (6.3 Astra, 6.2 Sol, 6.1 Terra, Luna). CLI 0.180.0 from December 23 remains the latest stable release. Automatic approval review defaults apply to eligible workspace-write sessions. |
+| [Collections](https://learn.chatgpt.com/use-cases) · [All use cases](https://learn.chatgpt.com/use-cases/all) · [Developer Blog](https://developers.openai.com/blog) | 12개 컬렉션의 고유 사례 121개와 개별 본문은 전일과 같습니다. 게시한 117개 중 영어 Starter prompt 110개가 공식 원문과 일치하고 7개는 양쪽 모두 없습니다. 공식에만 있는 4개와 실제 화면·복사 동작은 검수 대기 중입니다. / The 12 collections still cover 121 distinct cases with the same bodies as yesterday. Of 117 published cases, 110 English Starter prompts match exactly and seven are absent on both sides. Four official-only cases, product screens and clipboard behavior await review. |
+
 ## 2026-12-26
 부분 확인 / Partial review
 소셜 원문 확인 미완료 / Social originals not fully verified
