@@ -4888,3 +4888,180 @@ html[lang='en'] .open-image:after {
 .source .orig-overview-fact-date {
   font-size: 14px;
 }
+
+/* Keep the full team tips label visible at every width. */
+.menu a {
+  white-space: nowrap;
+}
+.menu .navSmall {
+  display: none;
+}
+@media (max-width: 960px) {
+  .menu .navSmall {
+    display: inline;
+  }
+  .menu .navFull {
+    display: none;
+  }
+}
+@media (min-width: 761px) and (max-width: 960px) {
+  #head nav {
+    gap: 16px;
+    padding-inline: 15px;
+  }
+  .menu {
+    gap: 6px;
+  }
+  .menu a {
+    font-size: 13px;
+    padding-inline: 4px;
+  }
+  .menu a.selected:after {
+    left: 3px;
+    right: 3px;
+  }
+}
+@media (max-width: 760px) {
+  #head .menu {
+    justify-content: space-between;
+    gap: 0;
+  }
+  #head .menu a {
+    font-size: clamp(11.5px, 3.2vw, 14px);
+  }
+}
+@media (max-width: 510px) {
+  #head .menu a[href='#home'] {
+    display: none;
+  }
+}
+@media (max-width: 369px) {
+  #head nav {
+    padding-inline: 9px;
+  }
+  html[lang='en'] #head .menu a {
+    font-size: 11px;
+    letter-spacing: -0.025em;
+  }
+}
+.tips .eyebrow > a {
+  color: var(--a);
+}
+.tips > .docTitle {
+  font-size: clamp(27px, 4vw, 42px);
+  line-height: 1.26;
+  margin: 8px 0 12px;
+}
+.tips > p {
+  max-width: 720px;
+  text-wrap: pretty;
+}
+.tipTools {
+  margin: 24px 0;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.tipTools input {
+  max-width: 510px;
+}
+#tipCount {
+  color: var(--muted);
+  font-size: 14px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+#tipResults {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+#tipResults .orig-field-tip-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 0;
+  min-width: 0;
+  padding: 23px;
+  border-radius: 14px;
+  color: var(--text);
+  text-decoration: none;
+  line-height: 1.66;
+  overflow-wrap: anywhere;
+}
+#tipResults .orig-field-tip-card h3 {
+  margin: 3px 0 10px;
+  font-size: 19px;
+  line-height: 1.4;
+}
+#tipResults .orig-field-tip-card p {
+  margin: 0 0 14px;
+  font-size: 15px;
+  line-height: 1.75;
+}
+#tipResults .orig-field-tip-card .orig-command-refs {
+  margin: auto 0 0;
+  font-size: 14px;
+}
+#tipResults a.orig-field-tip-card:after {
+  content: '원문 보기 ↗';
+  display: block;
+  margin-top: auto;
+  font-size: 14px;
+  color: var(--a);
+  font-weight: 600;
+}
+html[lang='en'] #tipResults a.orig-field-tip-card:after {
+  content: 'Read original ↗';
+}
+#tipResults a.orig-field-tip-card:hover {
+  border-color: var(--a);
+  background: var(--panel);
+}
+#tipEmpty {
+  padding: 32px 0 60px;
+  color: var(--sub);
+}
+#tipNotes {
+  margin-top: 40px;
+  padding: 4px 0 30px;
+  border-top: 1px solid var(--line);
+}
+#tipNotes .orig-field-source-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px 18px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+#tipNotes .orig-field-source-label {
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.tips .starter .button {
+  white-space: normal;
+}
+@media (max-width: 780px) {
+  #tipResults {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  #tipResults .orig-field-tip-card {
+    padding: 17px;
+  }
+  #tipResults .orig-field-tip-card h3 {
+    font-size: 18px;
+  }
+  .tipTools {
+    gap: 10px;
+    margin: 16px 0;
+  }
+  #tipCount {
+    font-size: 12px;
+  }
+  .tipTools input {
+    font-size: 15px;
+    padding: 12px 9px;
+  }
+}

@@ -93,10 +93,19 @@ const labels = () =>
   );
 const tabs = () =>
   T(
-    ['시작하기', '기능 가이드', '따라하기 실습', '업무별 활용 사례', '전자책'],
-    ['Start here', 'Guide', 'Practice', 'Use cases', 'E-books'],
+    ['시작하기', '기능 가이드', '따라하기 실습', '업무별 활용 사례', 'OpenAI 담당자 팁', '전자책'],
+    ['Start here', 'Guide', 'Practice', 'Use cases', 'OpenAI Team Tips', 'E-books'],
   );
-const ids = ['home', 'guide', 'practice', 'cases', 'book'];
+const tipKey = 'openai-field-tips';
+const ids = ['home', 'guide', 'practice', 'cases', tipKey, 'book'];
+const compactTabs = () =>
+  T(['홈', '가이드', '실습', '활용 사례'], ['Home', 'Guide', 'Practice', 'Cases']);
+function navLabel(label, i) {
+  const short = compactTabs()[i];
+  return !short || short === label
+    ? label
+    : `<span class="navFull">${label}</span><span class="navSmall">${short}</span>`;
+}
 const officeLabel = () => T('업무별 예제 9개', '9 worked examples');
 const chapters = () => db.articles[lang],
   lessons = () => db.labs[lang],
@@ -126,10 +135,10 @@ function frame(i, title) {
   document.documentElement.lang = lang;
   document.title = title + ' · Codex 101';
   $('head').innerHTML =
-    `<nav><a class="logo" href="#home">${ico('M3 5l7 7-7 7m10 0h8', 26)}Codex 101</a><div class="menu">${tabs()
+    `<nav aria-label="${T('주 메뉴', 'Main menu')}"><a aria-label="${T('Codex 101 홈', 'Codex 101 home')}" class="logo" href="#home">${ico('M3 5l7 7-7 7m10 0h8', 26)}Codex 101</a><div class="menu">${tabs()
       .map(
         (s, n) =>
-          `<a href="#${ids[n]}" ${n === i ? 'class="selected" aria-current="page"' : ''}>${s}</a>`,
+          `<a href="#${ids[n]}" ${n === i ? 'class="selected" aria-current="page"' : ''}>${navLabel(s, n)}</a>`,
       )
       .join(
         '',
@@ -322,6 +331,51 @@ const filterGuide = () => {
   all('.unit').forEach((u) => (u.hidden = !u.querySelector('.guideitem:not([hidden])')));
   $('emptyGuide').hidden = !!document.querySelector('.guideitem:not([hidden])');
 };
+// Chapter 20 and its original deep links share one collection and one set of sources.
+function tipPage(j) {
+  const d = chapters()[j],
+    info = intro[j],
+    rel = lessons()[Number(info[9]) - 1];
+  const heading = T('작성자나 키워드로 검색', 'Search by author or topic');
+  return `<div class="water" id="reader"><div class="homewrap tips">
+ <div class="eyebrow"><a href="#guide">${tabs()[1]}　${pad(j + 1)}</a></div>
+ <h1 class="docTitle">${chName(j)}</h1>
+ <p>${T('OpenAI 팀이 공개한 글에서 내 업무에 써 볼 만한 방법을 찾아보세요. 이름이나 주제로 검색하고, 원문에서 실제로 어떻게 썼는지 확인할 수 있어요.', 'Explore how people at OpenAI use Codex. Search by name or topic and follow the links to their original posts.')}</p>
+ <div class="tipTools"><input id="tipSearch" class="searchbox" type="search" placeholder="${heading}" aria-label="${heading}" aria-controls="tipResults"><span id="tipCount" role="status"></span></div>
+ <div id="tipEmpty" hidden>${T('일치하는 팁이 없어요. 다른 이름이나 키워드로 찾아보세요.', 'No matching tips. Try a different name or topic.')}</div>
+ <section id="tipResults" class="source"></section>
+ <section id="tipNotes" class="source">${d.body}</section>
+ <div class="starter"><div><div class="eyebrow">${T('직접 해 보기', 'Try it yourself')}</div><h2>${info[T(2, 3)]}</h2><p>${info[T(4, 5)]}</p>${btn('lab' + rel.n, rel.title)}</div><div>${fig(info[8], info[T(6, 7)])}</div></div>
+ <div class="nextLinks">${crumb(chkey(j - 1), T('이전 장', 'Previous chapter'))}${btn(chkey(j + 1), chName(j + 1))}</div>
+ </div></div>`;
+}
+function bindTips() {
+  const input = $('tipSearch'),
+    box = $('tipResults'),
+    notes = $('tipNotes');
+  const cards = all('.orig-field-tip-card', notes);
+  // Expose the full archive, including posts previously hidden inside a disclosure.
+  box.append(...cards);
+  all('.orig-field-tip-grid,details.orig-guide-details', notes).forEach((el) => el.remove());
+  const text = cards.map((el) => el.textContent.toLocaleLowerCase());
+  input.oninput = () => {
+    const words = input.value.trim().toLocaleLowerCase().split(/\s+/);
+    let found = 0;
+    cards.forEach((card, i) => {
+      card.hidden = !words.every((word) => text[i].includes(word));
+      if (!card.hidden) found++;
+    });
+    $('tipEmpty').hidden = found !== 0;
+    $('tipCount').textContent = T(
+      found + ' / ' + cards.length + '개',
+      found + ' / ' + cards.length + ' tips',
+    );
+    notes.hidden = !!input.value.trim();
+    updateProgress();
+  };
+  input.oninput();
+}
+
 function chapter(j) {
   const d = chapters()[j],
     row101 = intro[j],
@@ -728,7 +782,7 @@ function miniBind() {
   calc();
 }
 function books() {
-  return `<div class="water"><div class="homewrap books"><div class="eyebrow">${tabs()[4]} · shwna0329</div><h1 class="docTitle">${T('Codex로 내 업무 맡기기', 'Let Codex Handle My Work')}</h1><p>${T('실습에서 배운 방법을 내 업무에 적용할 때 펼쳐 보세요.', 'A Korean-language companion for applying these lessons at work.')}</p><div class="bookline"><b>${T('무료판', 'Free edition')}</b>${external('https://www.latpeed.com/products/W6f-t', T('무료판 보기', 'View free edition'), 'button')}</div><div class="bookline"><div><b>${T('유료판 · 제7판', 'Paid · Edition 7')}</b><p>${T('2026.12.14 개정', 'Revised December 14, 2026')}</p></div>${external('https://www.latpeed.com/products/Ltt8l', T('유료판 보기', 'View paid edition'), 'button primary')}</div>${btn('practice', T('실습으로 돌아가기', 'Back to practice'))}</div></div>`;
+  return `<div class="water"><div class="homewrap books"><div class="eyebrow">${tabs()[ids.indexOf('book')]} · shwna0329</div><h1 class="docTitle">${T('Codex로 내 업무 맡기기', 'Let Codex Handle My Work')}</h1><p>${T('실습에서 배운 방법을 내 업무에 적용할 때 펼쳐 보세요.', 'A Korean-language companion for applying these lessons at work.')}</p><div class="bookline"><b>${T('무료판', 'Free edition')}</b>${external('https://www.latpeed.com/products/W6f-t', T('무료판 보기', 'View free edition'), 'button')}</div><div class="bookline"><div><b>${T('유료판 · 제7판', 'Paid · Edition 7')}</b><p>${T('2026.12.14 개정', 'Revised December 14, 2026')}</p></div>${external('https://www.latpeed.com/products/Ltt8l', T('유료판 보기', 'View paid edition'), 'button primary')}</div>${btn('practice', T('실습으로 돌아가기', 'Back to practice'))}</div></div>`;
 }
 const bytes = (s) => Uint8Array.from(atob(s), (v) => v.charCodeAt(0)),
   decode = (s) => new TextDecoder().decode(bytes(s));
@@ -796,7 +850,10 @@ function show(k = urlkey()) {
   let area = 0,
     html = '',
     title = '';
-  if (idx >= 0) {
+  if (idx >= 0 && chkey(idx) === tipKey) {
+    html = tipPage(idx);
+    area = ids.indexOf(tipKey);
+  } else if (idx >= 0) {
     html = chapter(idx);
     title = chName(idx);
     area = 1;
@@ -839,11 +896,12 @@ function show(k = urlkey()) {
     title = tr(isCase, 'title');
   } else if (k === 'book') {
     html = books();
-    area = 4;
+    area = ids.indexOf('book');
   } else html = starts();
   frame(area, title || tabs()[area]);
   document.body.classList.toggle('studying', !!lab || idx >= 0);
   $('content').innerHTML = html;
+  if ($('tipSearch')) bindTips();
   if ($('spot')) spotlight();
   if ($('csearch')) {
     showCases();
@@ -899,7 +957,7 @@ function changeLang(next) {
   const original = rendered,
     baseY = $('head').offsetHeight + ($('fold')?.offsetHeight || 0) + 14;
   const sel =
-    '.source p, .source h3, .source h4, .source pre, .source details, .source figure, .source tr, .labstep, .finishbox, .rehearse, .unit, .caserow, .starter, .group, .opening, #doc>p, .review, .casegrid .caserows, .skillrows, .chapterlinks';
+    '.orig-field-tip-card,.source p, .source h3, .source h4, .source pre, .source details, .source figure, .source tr, .labstep, .finishbox, .rehearse, .unit, .caserow, .starter, .group, .opening, #doc>p, .review, .casegrid .caserows, .skillrows, .chapterlinks';
   const anchors = () => all(sel, $('content'));
   const old = anchors(),
     index = old.findIndex(
@@ -911,6 +969,7 @@ function changeLang(next) {
   const open = all('main details').map((t) => t.open),
     r = index >= 0 ? old[index].getBoundingClientRect() : null,
     scroll = scrollY;
+  const tipTerm = $('tipSearch')?.value;
   const note = $('sms')?.value,
     dirty = $('sms') && note !== $('sms').defaultValue;
   const option = $('period')?.selectedIndex,
@@ -933,6 +992,10 @@ function changeLang(next) {
     $('period').selectedIndex = option;
     $('at').value = clock;
     $('period').onchange();
+  }
+  if (tipTerm && $('tipSearch')) {
+    $('tipSearch').value = tipTerm;
+    $('tipSearch').oninput();
   }
   if (dirty && $('sms')) {
     $('sms').value = note;

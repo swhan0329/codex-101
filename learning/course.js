@@ -229,10 +229,10 @@ const course = {
       "4"
     ],
     [
-      "실무에서 배운 팁",
-      "Tips from practitioners",
-      "잘된 사례에서 한 가지만 가져온다면",
-      "Borrow one habit from a real project",
+      "OpenAI 담당자 팁",
+      "OpenAI Team Tips",
+      "OpenAI 팀은 Codex를 어떻게 쓸까요?",
+      "How does the OpenAI team use Codex?",
       "다른 사람의 작업을 읽을 때는 어떤 자료를 줬고 마지막에 무엇을 확인했는지 찾아보세요. 두 가지만 바꿔도 내 업무에서 해 볼 만한 실험이 생겨요.",
       "Look at what someone supplied and how they checked the result. Change those two details and you have a small experiment for your own work.",
       "검토를 두 방향으로 나눈 요청이에요. 하나는 숫자, 다른 하나는 빠뜨린 조건을 찾아요.",
