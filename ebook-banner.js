@@ -1,19 +1,22 @@
-// 배너 업데이트: EBOOK_BANNER.date만 바꾸면 표시 날짜와 닫기 기억 키가 함께 바뀝니다.
-// To release an update, change only EBOOK_BANNER.date; it also resets dismissal.
+// 개정일을 바꾸면 이전 공지를 닫은 독자에게도 새 배너가 표시됩니다.
+// A new revision date shows the banner again after a previous dismissal.
 (() => {
     const EBOOK_BANNER = {
-        date: '2026.10.15',
+        date: '2026.12.14',
+        edition: 7,
         paidUrl: 'https://www.latpeed.com/products/Ltt8l?utm_source=codex101&utm_medium=banner&utm_campaign=paid_launch',
         freeUrl: 'https://www.latpeed.com/products/W6f-t?utm_source=codex101&utm_medium=banner&utm_campaign=free',
         copy: {
             ko: {
-                message: '정리된 흐름으로 읽고 싶다면 → 『ChatGPT App으로 내 업무 맡기기』 유료판 (최근 업데이트 {date})',
+                title: '『Codex로 내 업무 맡기기』 유료판',
+                revision: '제{edition}판 · {date} 개정',
                 free: '무료판',
                 label: '전자책 안내',
                 close: '전자책 안내 닫기',
             },
             en: {
-                message: 'Read in order → “Let ChatGPT App Handle My Work” · Paid edition (Updated {date})',
+                title: 'Let Codex Handle My Work',
+                revision: 'Paid · Edition {edition} · Revised {date}',
                 free: 'Free',
                 label: 'Ebook announcement',
                 close: 'Dismiss ebook announcement',
@@ -36,6 +39,9 @@
     const paid = document.createElement('a');
     paid.className = 'ebook-banner-paid';
     paid.href = EBOOK_BANNER.paidUrl;
+    const title = document.createElement('strong');
+    const revision = document.createElement('span');
+    paid.append(title, ' ', revision);
     const free = document.createElement('a');
     free.className = 'ebook-banner-free';
     free.href = EBOOK_BANNER.freeUrl;
@@ -51,7 +57,8 @@
     function renderCopy(language) {
         const copy = EBOOK_BANNER.copy[language] || EBOOK_BANNER.copy.ko;
         banner.setAttribute('aria-label', copy.label);
-        paid.textContent = copy.message.replace('{date}', EBOOK_BANNER.date);
+        title.textContent = copy.title;
+        revision.textContent = copy.revision.replace('{edition}', EBOOK_BANNER.edition).replace('{date}', EBOOK_BANNER.date);
         free.textContent = copy.free;
         close.setAttribute('aria-label', copy.close);
     }

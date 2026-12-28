@@ -133,7 +133,13 @@ img {
 body[data-page] .ebook-banner-paid {
     min-width: 0;
     color: var(--ebook-text);
+    word-break: keep-all;
     overflow-wrap: anywhere;
+}
+
+.ebook-banner-paid span {
+    margin-inline-start: 6px;
+    color: var(--ebook-muted);
 }
 
 body[data-page] .ebook-banner-free {
@@ -7530,7 +7536,8 @@ body[data-page="home"] #s4 :is(th, td) {
     }
     body[data-page] .site-nav-link { min-height: 44px; border-radius: 6px; }
     .ebook-banner-inner { grid-template-columns: minmax(0, 1fr) auto 44px; min-height: 44px; padding: 0 12px; gap: 8px; }
-    body[data-page] .ebook-banner-paid { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+    body[data-page] .ebook-banner-paid { padding-block: 6px; font-size: 12px; }
+    .ebook-banner-paid span { display: block; margin-inline-start: 0; }
     .ebook-banner-close { min-width: 44px; min-height: 44px; }
     .mobile-disclosure { display: block; }
     .mobile-disclosure-body { display: block; }
