@@ -4,137 +4,152 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Codex 101 Use Cases — 한국어 실무 사례</title>
+    <title>Codex 101 — 업무별 활용 사례 · Use cases</title>
     <meta name="description"
-        content="OpenAI Codex 공식 use cases를 한국 실무자가 바로 이해할 수 있도록 직무와 상황 중심으로 재분류한 한국어 상세 가이드입니다." />
-    <meta property="og:title" content="Codex 101 Use Cases — 한국어 실무 사례" />
+        content="OpenAI Codex 공식 use cases를 한국 실무자가 바로 이해할 수 있도록 직무와 상황 중심으로 재분류한 한영 가이드입니다." />
+    <meta property="og:title" content="Codex 101 — 업무별 활용 사례 · Use cases" />
     <meta property="og:description"
-        content="메일, 코드 리뷰, UI 구현, 데이터 분석, 운영 자동화, iOS/macOS 앱까지 Codex에게 맡길 수 있는 일을 한국어 상세 예시로 확인하세요." />
+        content="메일, 코드 리뷰, UI 구현, 데이터 분석, 운영 자동화, iOS/macOS 앱까지 Codex에게 맡길 수 있는 일을 한영 예시로 확인하세요." />
     <meta property="og:type" content="website" />
     <link rel="icon" href="images/codex_cli.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap"
-        rel="stylesheet" />
-    <link rel="stylesheet" href="style.css?v=20261228-ebook" />
+    <link rel="stylesheet" href="learning/theme.css?v=55f95b6cd550">
+    <noscript><link rel="stylesheet" href="style.css?v=1bf37c3b2fc5"><style>
+    #head, #content, #foot, #viewer {display:none}
+    .plain {max-width: 850px; padding:24px; margin:auto}
+    .plain article {margin:24px 0}
+    </style></noscript>
 </head>
 
 <body data-page="use-cases" data-updated="2026-12-15">
-    <a class="skip-link" href="#use-case-browser" data-i18n="skip_to_content">본문으로 바로가기</a>
-    <script src="ebook-banner.js?v=20261228-ebook"></script>
-    <nav class="top-bar">
-        <div class="top-bar-inner">
-            <a href="index.html" class="logo">Codex 101</a>
-            <nav class="site-nav" id="site-page-nav" aria-label="Codex 101 pages">
-                <a href="index.html" class="site-nav-link" data-i18n="nav_guide">앱 가이드</a>
-                <a href="use-cases.html" class="site-nav-link active" aria-current="page" data-i18n="nav_use_cases">활용 사례</a>
-            </nav>
-            <div class="top-bar-actions">
-                <button id="theme-toggle" class="icon-btn" title="Toggle theme" aria-label="Toggle theme">🌙</button>
-                <label class="mobile-language"><span class="sr-only" data-i18n="mobile_language">언어</span><select id="mobile-language"><option value="ko">KO</option><option value="en">EN</option></select></label>
-                <button class="mobile-page-menu" type="button" aria-expanded="false" aria-controls="site-page-nav" data-i18n="mobile_page_menu">메뉴</button>
-                <div class="lang-switch">
-                    <button class="lang-btn active" data-lang="ko">한국어</button>
-                    <button class="lang-btn" data-lang="en">English</button>
-                </div>
-            </div>
-        </div>
-        <div class="reading-progress" aria-hidden="true">
-            <span id="reading-progress-bar" class="reading-progress-bar"></span>
-        </div>
-    </nav>
-
-    <header class="use-case-hero">
-        <div class="container">
-            <div class="use-case-hero-grid">
-                <div class="use-case-hero-copy">
-                    <p class="hero-badge">
-                        <span data-i18n="use_cases_hero_badge">공식 Use Cases 한국어 재분류</span>
-                        <span aria-hidden="true"> · </span>
-                        <span class="live-date" data-date-format="long">2026년 12월 15일</span>
-                    </p>
-                    <h1 class="use-case-title" data-i18n="use_cases_hero_title">Codex에게 무엇을 맡길 수 있을까?</h1>
-                    <p class="use-case-lead" data-i18n="use_cases_hero_lead">확인한 OpenAI 공식 사용 사례를 실무 상황별로 묶었습니다. 카드를 열어 난이도·시간·Skills & Plugins, 제공되는 프롬프트 또는 설정 안내, 결과물·주의점과 공식 원문을 확인하세요.</p>
-                    <p class="use-case-lead-mobile" data-i18n="mobile_cases_lead">업무에 맞는 사례를 검색하세요. 프롬프트·도구·주의점은 상세에서 확인합니다.</p>
-                    <div class="hero-cta">
-                        <a href="#use-case-browser" class="btn btn-primary" data-i18n="use_cases_hero_cta">사례 둘러보기</a>
-                        <a href="https://developers.openai.com/codex/use-cases" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" data-i18n="use_cases_official_cta">공식 원문 보기</a>
-                    </div>
-                </div>
-                <aside class="use-case-source-panel" aria-label="Use case page source note">
-                    <p class="use-case-source-label" data-i18n="use_cases_source_label">읽는 방법</p>
-                    <ol class="use-case-source-list">
-                        <li data-i18n="use_cases_source_1">영어 기능명이 아니라 한국 실무 상황 기준으로 먼저 고릅니다.</li>
-                        <li data-i18n="use_cases_source_2">카드를 누르면 아래에서 필요한 스킬과 플러그인을 먼저 봅니다.</li>
-                        <li data-i18n="use_cases_source_3">프롬프트가 제공된 사례는 한국어 번역과 공식 영어 원문을 봅니다. 설정 안내만 있는 사례는 공식 상세로 이어집니다.</li>
-                    </ol>
-                </aside>
-            </div>
-        </div>
-    </header>
-
-    <main class="use-case-page" id="use-case-browser" tabindex="-1" data-use-cases-root>
-        <div class="container">
-            <section class="use-case-section section">
-                <div class="use-case-controls">
-                    <div>
-                        <p class="overview-kicker" data-i18n="use_cases_controls_kicker">Korean-first categories</p>
-                        <h2 data-i18n="use_cases_controls_title">공식 카드를 한국 업무 흐름으로 다시 묶었습니다</h2>
-                    </div>
-                    <label class="use-case-search">
-                        <span class="sr-only" data-i18n="use_cases_search_label">사용 사례 검색</span>
-                        <input id="use-case-search" type="search" placeholder="메일, PR, Figma, 재무, iOS처럼 검색" autocomplete="off" data-i18n="use_cases_search_placeholder" />
-                    </label>
-                </div>
-
-                <label class="mobile-category-picker"><span class="sr-only" data-i18n="mobile_category">카테고리</span><select id="mobile-category"></select></label>
-                <div class="use-case-layout">
-                    <aside class="use-case-category-rail" aria-label="Use case categories">
-                        <button class="use-case-category active" type="button" data-use-case-filter="all">
-                            <span class="use-case-category-main">전체 보기</span>
-                            <span class="use-case-category-sub">모든 한국어 상세 사례</span>
-                            <span class="use-case-category-count" data-use-case-count="all">117</span>
-                        </button>
-                        <div id="use-case-categories" class="use-case-category-list"></div>
-                    </aside>
-
-                    <div class="use-case-workbench">
-                        <section class="use-case-results" aria-label="Use case cards">
-                            <div class="use-case-results-head">
-                                <p id="use-case-result-label" class="use-case-result-label" aria-live="polite">117개 사례</p>
-                                <p class="use-case-result-note" data-i18n="use_cases_result_note">사례를 고르면 프롬프트 또는 공식 설정 안내와 상세 가이드가 열립니다.</p>
-                            </div>
-                            <div id="use-case-grid" class="use-case-grid"></div>
-                        </section>
-
-                        <aside id="use-case-detail" class="use-case-detail" aria-live="polite">
-                            <div class="use-case-detail-empty">
-                                <p class="overview-kicker" data-i18n="use_cases_empty_kicker">Detail</p>
-                                <h2 data-i18n="use_cases_empty_title">왼쪽에서 사례를 선택하세요</h2>
-                                <p data-i18n="use_cases_empty_desc">선택한 사례의 공식 태그, Skills & Plugins, 제공되는 Starter prompt 또는 설정 안내, 결과물, 주의점과 원문 링크가 표시됩니다.</p>
-                            </div>
-                        </aside>
-                    </div>
-                </div>
-            </section>
-        </div>
-    </main>
-
-    <footer class="footer">
-        <div class="container">
-            <p class="footer-contrib" data-i18n="use_cases_footer_contrib">이 페이지는 OpenAI 공식 Codex use cases를 한국어 실무 맥락으로 재구성한 보조 가이드입니다. 원문과 최신 세부사항은 각 공식 링크를 함께 확인하세요.</p>
-            <p class="footer-meta">
-                <span data-i18n="footer_date_prefix">최종 업데이트</span>:
-                <span class="live-date" data-date-format="long">2026년 12월 15일</span>
-            </p>
-            <p class="footer-meta">Made by <a href="https://github.com/swhan0329" target="_blank">@swhan0329</a></p>
-        </div>
-    </footer>
-
-    <script src="i18n.js?v=20261228-astra-media"></script>
-    <script src="use-cases-data.js?v=20261215-chat-work"></script>
-    <script src="app.js?v=20261118-mobile-reading"></script>
+<div id="announcement"></div><header id="head"></header><main id="content" tabindex="-1"></main><footer class="footer" id="foot"></footer>
+<dialog id="viewer" aria-labelledby="plabel"><div class="head"><span id="plabel"></span><button id="zoom"></button><button id="dismiss"></button></div><div class="overflow" id="overflow"><img id="large" alt=""></div></dialog>
+<noscript>
+<main class="plain"><a href="index.html">Codex 101</a><h1>업무별 활용 사례</h1>
+<!-- case-summary -->
+<article id="daily-work-brief"><h2>업무 비서실장 설정하기</h2><p>연결된 메시지·메일·캘린더·문서의 변화를 매시간 확인하고 우선순위·회의 준비·답장 초안을 정리합니다.</p><a href="https://learn.chatgpt.com/use-cases/daily-work-brief">원문 보기</a></article>
+<article id="feedback-synthesis"><h2>여러 도구의 제품 피드백 분석하기</h2><p>Slack·설문·이슈·지원·연구 자료를 근거가 있는 주제로 묶고 Sheet나 Doc에서 검토할 후속 초안을 준비합니다.</p><a href="https://learn.chatgpt.com/use-cases/feedback-synthesis">원문 보기</a></article>
+<article id="clean-messy-data"><h2>지저분한 표 데이터를 원본 보존하며 정리하기</h2><p>CSV나 spreadsheet export를 정리하되 원본은 그대로 두고 재현 가능한 변환을 남깁니다.</p><a href="https://developers.openai.com/codex/use-cases/clean-messy-data">원문 보기</a></article>
+<article id="analyze-data-export"><h2>계속 최신화되는 대시보드 만들기</h2><p>ChatGPT의 Data 플러그인으로 분석 결과를 인터랙티브 대시보드로 만들고 Site로 공유합니다.</p><a href="https://learn.chatgpt.com/use-cases/analyze-data-export">원문 보기</a></article>
+<article id="github-code-reviews"><h2>GitHub PR을 먼저 읽고 위험 지점 찾기</h2><p>PR diff를 읽고 회귀 위험, 누락된 테스트, 리뷰 질문을 정리합니다.</p><a href="https://developers.openai.com/codex/use-cases/github-code-reviews">원문 보기</a></article>
+<article id="manage-your-inbox"><h2>받은메일함을 inbox zero로 정리하기</h2><p>쌓인 메일함에서 답장, 결정, 주의가 필요한 메시지를 찾고 내 말투의 초안과 정리 제안을 만듭니다.</p><a href="https://learn.chatgpt.com/use-cases/manage-your-inbox">원문 보기</a></article>
+<article id="frontend-designs"><h2>스크린샷과 레퍼런스를 반응형 UI로 구현하기</h2><p>디자인 레퍼런스를 코드로 옮기고 데스크톱/모바일 화면에서 직접 검증합니다.</p><a href="https://developers.openai.com/codex/use-cases/frontend-designs">원문 보기</a></article>
+<article id="codebase-onboarding"><h2>낯선 대형 코드베이스 빠르게 파악하기</h2><p>요청 흐름, 주요 모듈, 진입 파일, 데이터 경로를 추적합니다.</p><a href="https://developers.openai.com/codex/use-cases/codebase-onboarding">원문 보기</a></article>
+<article id="macos-sidebar-detail-inspector"><h2>Mac 앱의 sidebar-detail-inspector shell 만들기</h2><p>SwiftUI로 Mac-native 앱의 기본 구조와 탐색 레이아웃을 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/macos-sidebar-detail-inspector">원문 보기</a></article>
+<article id="use-your-computer-with-codex"><h2>내 컴퓨터의 앱으로 업무 처리하기</h2><p>ChatGPT 데스크톱 앱에서 macOS·Windows 앱과 로컬 파일의 작업을 맡기고 접근 권한과 결과를 검토합니다.</p><a href="https://learn.chatgpt.com/use-cases/use-your-computer-with-codex">원문 보기</a></article>
+<article id="automation-bug-triage"><h2>매일 들어오는 버그 리포트 자동 triage하기</h2><p>버그 리포트를 심각도, 재현 가능성, 담당 영역별로 정리하고 반복 실행 가능하게 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/automation-bug-triage">원문 보기</a></article>
+<article id="generate-slide-decks"><h2>슬라이드 덱을 만들거나 수정하기</h2><p>원본 자료, 기존 덱, 템플릿을 바탕으로 Google Slides나 PowerPoint 발표자료를 만들거나 고칩니다. 공식 문서는 GPT-6.3 Astra를 권합니다.</p><a href="https://developers.openai.com/codex/use-cases/generate-slide-decks">원문 보기</a></article>
+<article id="slack-coding-tasks"><h2>Slack 스레드에서 코딩 작업 시작하기</h2><p>Slack 논의를 작은 cloud 작업이나 PR 후보로 바꿉니다.</p><a href="https://developers.openai.com/codex/use-cases/slack-coding-tasks">원문 보기</a></article>
+<article id="new-hire-onboarding"><h2>신규 입사자 온보딩 자료 준비하기</h2><p>온보딩 체크리스트, 팀 소개, 첫 주 일정, 환영 문서 초안을 준비합니다.</p><a href="https://developers.openai.com/codex/use-cases/new-hire-onboarding">원문 보기</a></article>
+<article id="learn-a-new-concept"><h2>새 개념을 검토 가능한 학습 리포트로 만들기</h2><p>긴 문서나 자료를 읽고 핵심 개념, 예시, 다음 질문을 정리합니다.</p><a href="https://developers.openai.com/codex/use-cases/learn-a-new-concept">원문 보기</a></article>
+<article id="api-integration-migrations"><h2>OpenAI API 연동 최신 방식으로 업그레이드하기</h2><p>기존 OpenAI API 연동을 최신 모델과 API 패턴에 맞춰 옮깁니다. 공식 사례는 GPT-6.3 Astra와 6.2 Astra를 비교하고 프롬프트를 조정할지 먼저 판단하라고 안내합니다.</p><a href="https://developers.openai.com/codex/use-cases/api-integration-migrations">원문 보기</a></article>
+<article id="deploy-app-or-website"><h2>앱이나 웹사이트를 만들고 미리보기 URL까지 받기</h2><p>웹 앱을 만들거나 업데이트한 뒤 preview 배포와 접속 검증까지 진행합니다.</p><a href="https://developers.openai.com/codex/use-cases/deploy-app-or-website">원문 보기</a></article>
+<article id="figma-designs-to-code"><h2>Figma 선택 영역을 실제 코드로 옮기기</h2><p>Figma의 design context, assets, variants를 읽고 repo의 design system에 맞는 UI 코드와 Playwright 기반 시각 검증으로 연결합니다.</p><a href="https://developers.openai.com/codex/use-cases/figma-designs-to-code">원문 보기</a></article>
+<article id="qa-your-app-with-computer-use"><h2>Computer Use로 실제 앱 흐름 QA하기</h2><p>Codex가 앱을 직접 클릭하며 주요 흐름을 확인하고 깨지는 지점을 기록합니다.</p><a href="https://developers.openai.com/codex/use-cases/qa-your-app-with-computer-use">원문 보기</a></article>
+<article id="datasets-and-reports"><h2>데이터셋을 분석해 보고서와 시각화로 만들기</h2><p>ChatGPT의 Data 플러그인으로 연결된 데이터에서 업무 질문에 답하고, 근거 차트가 포함된 보고서나 대시보드를 만듭니다.</p><a href="https://learn.chatgpt.com/use-cases/datasets-and-reports">원문 보기</a></article>
+<article id="complete-tasks-from-messages"><h2>메시지 스레드에서 실제 할 일까지 처리하기</h2><p>iMessage나 채팅에서 나온 요청을 읽고 관련 앱까지 이어서 처리하는 흐름입니다.</p><a href="https://developers.openai.com/codex/use-cases/complete-tasks-from-messages">원문 보기</a></article>
+<article id="idea-to-proof-of-concept"><h2>아이디어를 첫 프로토타입으로 만들기</h2><p>아이디어를 화면 콘셉트, 핵심 기능, 첫 동작 버전으로 빠르게 좁힙니다.</p><a href="https://developers.openai.com/codex/use-cases/idea-to-proof-of-concept">원문 보기</a></article>
+<article id="browser-games"><h2>브라우저에서 바로 해볼 수 있는 게임 만들기</h2><p>게임 규칙과 상호작용을 정하고 브라우저에서 플레이 가능한 버전까지 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/browser-games">원문 보기</a></article>
+<article id="iterate-on-difficult-problems"><h2>어려운 문제를 점수화된 개선 루프로 풀기</h2><p>풀기 어려운 작업을 평가 기준, 반복 실험, 점수 비교 방식으로 진행합니다.</p><a href="https://developers.openai.com/codex/use-cases/iterate-on-difficult-problems">원문 보기</a></article>
+<article id="reusable-codex-skills"><h2>반복 업무를 Codex skill로 저장하기</h2><p>자주 반복하는 절차를 skill 문서와 스크립트로 남겨 다음 작업에서 재사용합니다.</p><a href="https://developers.openai.com/codex/use-cases/reusable-codex-skills">원문 보기</a></article>
+<article id="update-documentation"><h2>문서를 코드와 공식 출처 기준으로 최신화하기</h2><p>코드, changelog, 공식 문서를 대조해 README나 가이드를 업데이트합니다.</p><a href="https://developers.openai.com/codex/use-cases/update-documentation">원문 보기</a></article>
+<article id="native-ios-apps"><h2>iPhone/iPad용 SwiftUI 앱 만들기</h2><p>SwiftUI 앱을 스캐폴딩하고, 빌드하고, 시뮬레이터에서 확인합니다.</p><a href="https://developers.openai.com/codex/use-cases/native-ios-apps">원문 보기</a></article>
+<article id="discover-protein-folding-architectures"><h2>단백질 접힘 모델 가설 검증하기</h2><p>과학자가 정한 AlphaFold2 계열 가설을 NanoFold 검증 점수와 지속적인 실험 기록으로 비교합니다.</p><a href="https://learn.chatgpt.com/use-cases/discover-protein-folding-architectures">원문 보기</a></article>
+<article id="refactor-your-codebase"><h2>동작을 바꾸지 않고 코드 정리하기</h2><p>죽은 코드 제거, 중복 정리, 오래된 패턴 현대화를 테스트와 함께 진행합니다.</p><a href="https://developers.openai.com/codex/use-cases/refactor-your-codebase">원문 보기</a></article>
+<article id="ios-app-intents"><h2>iOS 앱 기능을 Shortcuts/Siri/Spotlight에 연결하기</h2><p>앱의 액션과 콘텐츠를 App Intents로 노출합니다.</p><a href="https://developers.openai.com/codex/use-cases/ios-app-intents">원문 보기</a></article>
+<article id="native-macos-apps"><h2>네이티브 macOS 앱 만들고 디버깅하기</h2><p>SwiftUI 기반 Mac 앱을 만들고 빌드/실행/디버깅합니다.</p><a href="https://developers.openai.com/codex/use-cases/native-macos-apps">원문 보기</a></article>
+<article id="ios-liquid-glass"><h2>SwiftUI 앱을 Liquid Glass 스타일로 이전하기</h2><p>iOS 26 API와 Xcode 26 기준으로 기존 SwiftUI 화면을 새 시각 체계에 맞춥니다.</p><a href="https://developers.openai.com/codex/use-cases/ios-liquid-glass">원문 보기</a></article>
+<article id="macos-telemetry-logs"><h2>Mac 앱 기능에 Logger 기반 telemetry 붙이기</h2><p>특정 Mac 앱 액션을 Logger로 instrument하고 실제 로그에서 확인합니다.</p><a href="https://developers.openai.com/codex/use-cases/macos-telemetry-logs">원문 보기</a></article>
+<article id="ios-simulator-bug-debugging"><h2>iOS Simulator에서 버그를 직접 재현하고 증거 남기기</h2><p>XcodeBuildMCP 등을 사용해 simulator 앱을 조작하고 로그, 스크린샷, 원인을 찾습니다.</p><a href="https://developers.openai.com/codex/use-cases/ios-simulator-bug-debugging">원문 보기</a></article>
+<article id="scrna-seq-post-count-qc"><h2>single-cell RNA-seq QC와 annotation 검토하기</h2><p>single-cell QC, annotation, UMAP 결과를 한 thread에서 검토 가능한 분석으로 정리합니다.</p><a href="https://developers.openai.com/codex/use-cases/scrna-seq-post-count-qc">원문 보기</a></article>
+<article id="target-prioritization"><h2>여러 근거 축으로 drug target 우선순위화하기</h2><p>유전학, cohort, literature, clinical evidence를 나눠 target ranking을 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/target-prioritization">원문 보기</a></article>
+<article id="bulk-rna-seq-fastq-qc"><h2>bulk RNA-seq 입력을 differential expression 전에 검증하기</h2><p>sample sheet, FASTQ, reference를 점검하고 분석 전 입력 문제를 찾습니다.</p><a href="https://developers.openai.com/codex/use-cases/bulk-rna-seq-fastq-qc">원문 보기</a></article>
+<article id="remediate-vulnerability-backlog"><h2>취약점 backlog를 최소 수정과 회귀 검증으로 처리하기</h2><p>검토된 보안 findings를 작은 수정 단위로 바꾸고 regression evidence를 남깁니다.</p><a href="https://developers.openai.com/codex/use-cases/remediate-vulnerability-backlog">원문 보기</a></article>
+<article id="deep-security-scan"><h2>승인된 repo를 깊게 보안 스캔하기</h2><p>authorized repository에서 plausible vulnerability를 높은 recall로 탐색합니다.</p><a href="https://developers.openai.com/codex/use-cases/deep-security-scan">원문 보기</a></article>
+<article id="scan-code-changes-for-security"><h2>PR이나 local diff의 보안 회귀 찾기</h2><p>변경된 코드만 중심으로 secrets, auth, injection, 권한 회귀를 리뷰합니다.</p><a href="https://developers.openai.com/codex/use-cases/scan-code-changes-for-security">원문 보기</a></article>
+<article id="code-migrations"><h2>레거시 스택을 체크포인트 단위로 이전하기</h2><p>큰 마이그레이션을 작은 단계로 쪼개고 각 단계마다 빌드와 테스트를 확인합니다. 공식 문서는 GPT-6.3 Astra를 권합니다.</p><a href="https://developers.openai.com/codex/use-cases/code-migrations">원문 보기</a></article>
+<article id="ios-swiftui-view-refactor"><h2>커진 SwiftUI 화면을 작은 view로 나누기</h2><p>동작을 유지하면서 거대한 SwiftUI view를 읽기 쉬운 subview로 분리합니다.</p><a href="https://developers.openai.com/codex/use-cases/ios-swiftui-view-refactor">원문 보기</a></article>
+<article id="draft-prds-from-sources"><h2>내부 맥락에서 PRD 초안 만들기</h2><p>Linear, Slack, 문서, 회의 노트를 묶어 제품 요구사항 문서 초안을 만듭니다. 공식 문서는 GPT-6.3 Astra를 권합니다.</p><a href="https://developers.openai.com/codex/use-cases/draft-prds-from-sources">원문 보기</a></article>
+<article id="cash-flow-forecast"><h2>현금흐름 예측 워크북 만들기</h2><p>입출금 계획과 실제치를 editable workbook으로 묶어 유동성 저점을 찾습니다.</p><a href="https://developers.openai.com/codex/use-cases/cash-flow-forecast">원문 보기</a></article>
+<article id="dcf-model"><h2>DCF 밸류에이션 모델 만들기</h2><p>재무 입력값을 바탕으로 수정 가능한 DCF valuation workbook을 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/dcf-model">원문 보기</a></article>
+<article id="budget-vs-actuals-review"><h2>예산 대비 실제 집행 차이 분석하기</h2><p>계획, 실제, 마감 메모를 묶어 variance workbook과 설명을 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/budget-vs-actuals-review">원문 보기</a></article>
+<article id="follow-goals"><h2>오래 걸리는 목표를 끝날 때까지 추적하게 하기</h2><p>긴 작업의 목표, 완료 조건, 다음 행동을 유지하며 여러 턴에 걸쳐 진행합니다.</p><a href="https://developers.openai.com/codex/use-cases/follow-goals">원문 보기</a></article>
+<article id="ai-app-evals"><h2>AI 앱에 평가 세트 붙이기</h2><p>기대 동작을 테스트 케이스로 만들고 Promptfoo 같은 eval suite로 자동 확인합니다.</p><a href="https://developers.openai.com/codex/use-cases/ai-app-evals">원문 보기</a></article>
+<article id="user-stories-to-ui-mocks"><h2>사용자 피드백을 UI 목업으로 바꾸기</h2><p>피드백, 이슈, 디자인 맥락을 사용자 스토리와 화면 목업으로 정리합니다.</p><a href="https://developers.openai.com/codex/use-cases/user-stories-to-ui-mocks">원문 보기</a></article>
+<article id="chatgpt-apps"><h2>내 서비스를 ChatGPT 앱으로 가져오기</h2><p>좁은 사용자 흐름을 정하고 MCP server, widget, ChatGPT 앱 연결로 확장합니다.</p><a href="https://developers.openai.com/codex/use-cases/chatgpt-apps">원문 보기</a></article>
+<article id="react-native-expo-apps"><h2>Expo 기반 React Native 앱 시작하기</h2><p>모바일 앱 아이디어를 Expo Router 관례에 맞춰 동작하는 첫 버전으로 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/react-native-expo-apps">원문 보기</a></article>
+<article id="agent-friendly-clis"><h2>Codex가 안정적으로 쓸 수 있는 CLI 만들기</h2><p>API, 로그, export, 팀 스크립트를 Codex가 반복 실행하기 좋은 명령으로 감쌉니다.</p><a href="https://developers.openai.com/codex/use-cases/agent-friendly-clis">원문 보기</a></article>
+<article id="slack-action-triage"><h2>Slack에서 액션 필요한 것만 우선순위화하기</h2><p>Slack 멘션, DM, 스레드에서 직접 요청과 암묵적 후속 조치를 나눕니다.</p><a href="https://developers.openai.com/codex/use-cases/slack-action-triage">원문 보기</a></article>
+<article id="verified-operations-workflows"><h2>반복 운영 작업을 실행하고 결과까지 검증하기</h2><p>정해진 입력을 처리하고 로그나 산출물로 성공 여부를 확인하는 운영 흐름입니다.</p><a href="https://developers.openai.com/codex/use-cases/verified-operations-workflows">원문 보기</a></article>
+<article id="build-and-deploy-internal-apps"><h2>Sites로 내부 앱을 만들고 배포하기</h2><p>팀 워크플로를 Sites 기반 비공개 내부 앱으로 만들고 모바일·데스크톱에서 검토한 뒤 반복 개선합니다.</p><a href="https://developers.openai.com/codex/use-cases/build-and-deploy-internal-apps">원문 보기</a></article>
+<article id="zoom-meeting-follow-ups"><h2>Zoom 회의 내용을 후속 액션으로 바꾸기</h2><p>회의 녹취나 요약에서 고객 메일, CRM 업데이트, 팀 공유 메시지를 만듭니다. 공식 문서는 GPT-6.3 Astra를 권합니다.</p><a href="https://developers.openai.com/codex/use-cases/zoom-meeting-follow-ups">원문 보기</a></article>
+<article id="dependency-incident-audits"><h2>패키지 보안 이슈가 우리 repo에 미치는 영향 확인하기</h2><p>공개 advisory나 취약점 공지를 읽고 실제 코드 사용 여부와 대응 계획을 점검합니다.</p><a href="https://developers.openai.com/codex/use-cases/dependency-incident-audits">원문 보기</a></article>
+<article id="meeting-prep-briefs"><h2>회의 전에 의제와 준비 메모 만들기</h2><p>캘린더, 이전 메일, 문서 맥락을 묶어 회의 전에 볼 브리프를 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/meeting-prep-briefs">원문 보기</a></article>
+<article id="event-launch-playbooks"><h2>행사 운영 플레이북 만들기</h2><p>행사 준비, 홍보, 참가자 관리, 당일 운영, 후속 정리를 반복 가능한 절차로 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/event-launch-playbooks">원문 보기</a></article>
+<article id="monthly-business-review-narrative"><h2>비즈니스 리뷰 준비하기</h2><p>KPI 대시보드, 결산 워크북, 지표 정의, 예측 업데이트, 이전 리뷰, 담당자 메모를 바탕으로 주요 변화와 차이, 이상 징후, 위험, 데이터 품질 문제, 후속 조치를 검토 가능한 서술형 보고서로 정리합니다.</p><a href="https://developers.openai.com/codex/use-cases/monthly-business-review-narrative">원문 보기</a></article>
+<article id="cfo-board-reporting-pack"><h2>리더십 보고 패키지 준비하기</h2><p>이전 보고 패키지, 진행 개요, 이니셔티브 트래커, KPI와 예측 자료, 리더십 메모, 담당자 의견을 바탕으로 일관된 흐름과 검증된 근거, 위험, 마일스톤, 검토 표시가 포함된 편집 가능한 회사 또는 이사회 보고 자료를 만듭니다. 공식 문서는 GPT-6.3 Astra를 권합니다.</p><a href="https://developers.openai.com/codex/use-cases/cfo-board-reporting-pack">원문 보기</a></article>
+<article id="kpi-root-cause-analysis"><h2>KPI 원인 분석하기</h2><p>KPI 대시보드, 지표 정의, 원본 내보내기, 세그먼트 분석, 출시 맥락, 이해관계자 스레드를 바탕으로 확인된 원인과 가설을 분리한 근거 중심의 원인 분석 보고서를 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/kpi-root-cause-analysis">원문 보기</a></article>
+<article id="dashboard-builder-monitor"><h2>대시보드와 모니터링 워크플로 계획하기</h2><p>전략 브리프, 업무 흐름 맥락, 지표 정의, 원본 내보내기, 대시보드 예시, 이해관계자 피드백을 바탕으로 대시보드 명세와 모니터링 계획 초안을 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/dashboard-builder-monitor">원문 보기</a></article>
+<article id="strategic-initiative-health-update"><h2>전략 과제 상태 업데이트 준비하기</h2><p>프로젝트 트래커, 이니셔티브 문서, KPI 변화, 이전 브리프, 담당자 메모, 의사결정 기록, 이해관계자 맥락을 바탕으로 진행 상황, 주요 변화, 장애물, 위험, 필요한 결정, 오래된 항목을 정리합니다.</p><a href="https://developers.openai.com/codex/use-cases/strategic-initiative-health-update">원문 보기</a></article>
+<article id="prioritize-accounts"><h2>계정 우선순위 정하기</h2><p>계정 기록, 고객 대화, 사용 신호, 갱신 또는 성장 맥락, 검토 기준을 바탕으로 근거와 위험, 다음 조치, 출처 링크, 후속 초안이 포함된 계정 우선순위 보고서를 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/prioritize-accounts">원문 보기</a></article>
+<article id="forecast-risk-review"><h2>예측 위험 검토하기</h2><p>예측 스냅샷, 영업 기회 기록, 통화 메모, 거래 스레드, 이메일 맥락, 지원·법무 상태, 사용 신호, 담당자 메모를 바탕으로 거래별 근거가 포함된 예측 위험 검토를 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/forecast-risk-review">원문 보기</a></article>
+<article id="run-student-club-project"><h2>학생 동아리 프로젝트 운영하기</h2><p>프로젝트 브리프, 공유 폴더, 회의 메모, 예산, 구성원 일정, 학교 요구사항, 마감일을 바탕으로 마일스톤 계획, 담당자 트래커, 커뮤니케이션 초안, 위험 기록을 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/run-student-club-project">원문 보기</a></article>
+<article id="analytics-request-agent"><h2>분석 요청 범위 정하기</h2><p>이해관계자의 요청, 비즈니스 맥락, 지표 용어집, 원본 내보내기, 대시보드 링크, 요청 스레드를 바탕으로 질문 범위를 정의하고 누락된 입력을 찾은 뒤 1차 분석과 검토 가능한 답변을 준비합니다.</p><a href="https://developers.openai.com/codex/use-cases/analytics-request-agent">원문 보기</a></article>
+<article id="research-to-decision-memo"><h2>조사 결과를 의사결정 메모로 바꾸기</h2><p>리서치, 계획 문서, 모델, 대시보드, 이해관계자 맥락, 미해결 질문을 바탕으로 근거와 해석을 분리하고 리더십이 검토할 수 있는 출처 기반 의사결정 메모를 작성합니다.</p><a href="https://developers.openai.com/codex/use-cases/research-to-decision-memo">원문 보기</a></article>
+<article id="initiative-off-track-brief"><h2>전략 과제 이탈 브리프 작성하기</h2><p>경영진 요청, 이니셔티브 문서, KPI 대시보드, 프로젝트 트래커, 재무 모델, 회의 메모, 이해관계자 스레드, 담당자 업데이트를 바탕으로 경영진용 계획 이탈 보고서 초안을 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/initiative-off-track-brief">원문 보기</a></article>
+<article id="audit-course-section-consistency"><h2>분반 간 수업 일관성 점검하기</h2><p>강의계획서, 일정, 과제, 정책, LMS 내보내기, 학과 지침을 비교해 충돌 항목과 우선순위, 담당자가 포함된 근거 중심의 분반 일관성 점검을 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/audit-course-section-consistency">원문 보기</a></article>
+<article id="build-unit-plan-from-sources"><h2>원본 자료로 단원 계획 만들기</h2><p>성취 기준, 교육과정 지침, 이전 수업 파일, 학교 일정, 평가 지침, 학습자 요구를 바탕으로 목표와 수업 순서, 출처 링크, 검토 표시가 포함된 편집 가능한 단원 계획을 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/build-unit-plan-from-sources">원문 보기</a></article>
+<article id="variance-driver-bridge"><h2>변동 원인 분석표 만들기</h2><p>실적, 예산, 예측, KPI 데이터, 중요도 기준, 담당자 메모를 바탕으로 주요 변동 원인의 영향도를 정렬하고 조정 내역, 질문, 출처 인용이 포함된 편집 가능한 차이 분석표를 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/variance-driver-bridge">원문 보기</a></article>
+<article id="build-interactive-lesson-resource"><h2>대화형 수업 자료 만들기</h2><p>승인된 수업 자료, 연습 문제, 피드백 규칙, 접근성 요구사항, 디자인 선호를 바탕으로 교육자 검토용 대화형 수업 자료를 Sites로 만들고 테스트합니다.</p><a href="https://developers.openai.com/codex/use-cases/build-interactive-lesson-resource">원문 보기</a></article>
+<article id="calibrate-assessments"><h2>평가 기준 조정하기</h2><p>비식별화된 제출물, 루브릭, 성적 내보내기, 피드백 예시를 바탕으로 근거 표시, 채점 패턴 점검, 루브릭 명확화 권고가 포함된 평가 조정 워크북을 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/calibrate-assessments">원문 보기</a></article>
+<article id="finance-model-cleanup"><h2>재무 모델 정리 및 검토하기</h2><p>재무 모델과 관련 출처를 바탕으로 안전한 정리 작업을 수행하고, 수식 위험, 끊어진 링크, 출처 대사, 담당자 확인이 필요한 가정을 심각도순으로 정리한 QA 메모를 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/finance-model-cleanup">원문 보기</a></article>
+<article id="create-classroom-materials-pack"><h2>수업 자료 패키지 만들기</h2><p>검토된 수업 덱, 단원 계획, 학교 지침, 기존 자료, 접근성 또는 언어 요구사항을 바탕으로 교사용 가이드, 학생용 유인물, 정답지, 가정 안내문, 준비물 체크리스트를 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/create-classroom-materials-pack">원문 보기</a></article>
+<article id="create-lesson-deck"><h2>수업 덱 만들기</h2><p>검토된 단원 계획, 기존 슬라이드 또는 메모, 교육기관 템플릿, 승인된 이미지, 접근성 요구사항을 바탕으로 발표자 메모, 이해도 점검, 출처 표시가 포함된 수업 덱을 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/create-lesson-deck">원문 보기</a></article>
+<article id="stalled-deal-diagnosis"><h2>정체된 거래 진단하기</h2><p>영업 단계 이력, 완료 활동, 통화 기록, 이메일, 거래 스레드, 보안·조달 메모, 계정 맥락을 바탕으로 장애물, 이전 시도, 에스컬레이션 경로, 다음 조치를 설명합니다.</p><a href="https://developers.openai.com/codex/use-cases/stalled-deal-diagnosis">원문 보기</a></article>
+<article id="business-impact-readout"><h2>비즈니스 영향 측정하기</h2><p>실험 또는 출시 계획, 성공 지표, 코호트 데이터, 대시보드 내보내기, 고객 신호, 출시 메모를 바탕으로 개선 효과를 정량화하고 가드레일과 세그먼트를 점검한 근거 중심의 영향 분석 보고서를 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/business-impact-readout">원문 보기</a></article>
+<article id="scenario-tradeoff-model"><h2>전략 시나리오와 상충 관계 모델링하기</h2><p>재무 모델, KPI 대시보드, 계획 문서, 시장 맥락, 이해관계자 메모, 운영 데이터, 의사결정 기준을 바탕으로 선택지를 비교하고 검토 가능한 시나리오·상충 관계 모델을 만듭니다. 공식 문서는 GPT-6.3 Astra를 권합니다.</p><a href="https://developers.openai.com/codex/use-cases/scenario-tradeoff-model">원문 보기</a></article>
+<article id="organize-lesson-unit-folder"><h2>수업·단원 폴더 정리하기</h2><p>기존 수업 또는 단원 폴더에서 중복 파일을 찾고, 실용적인 하위 폴더를 제안하고, 원본을 보존하고, 이전 초안을 보관하고, 파일명을 표준화한 뒤 변경 요약을 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/organize-lesson-unit-folder">원문 보기</a></article>
+<article id="organize-semester-workspace"><h2>학기 작업 공간 정리하기</h2><p>교과목 폴더, 강의계획서, 과제 안내, 읽기 자료, 노트, 일정 맥락을 바탕으로 학기 작업 공간을 정리하고 원본을 보존하며 공식 출처와 연결된 마감일 트래커를 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/organize-semester-workspace">원문 보기</a></article>
+<article id="plan-budget-and-schedule"><h2>예산과 일정 계획하기</h2><p>수업 일정, 근무 시간, 반복 일정, 수입, 지출, 청구서를 바탕으로 주간 계획 대시보드, 일정 충돌 보기, 예산 트래커, 조정 가능한 실행 계획을 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/plan-budget-and-schedule">원문 보기</a></article>
+<article id="prepare-committee-packet"><h2>위원회 자료 패키지 준비하기</h2><p>이전 회의록, 정책 초안, 이해관계자 피드백, 프로그램 데이터, 운영 규칙, 의사결정 기준을 바탕으로 출처가 연결된 의사결정 브리프, 선택지, 회의 안건, 회의록 템플릿을 준비합니다.</p><a href="https://developers.openai.com/codex/use-cases/prepare-committee-packet">원문 보기</a></article>
+<article id="refresh-forecast-and-plan"><h2>예측과 운영 계획 업데이트하기</h2><p>운영 모델, 최신 실적, 승인된 가정, 담당자 입력, 시나리오 규칙을 바탕으로 예측을 갱신하고 민감도, 발동 조건, 검토 메모와 함께 여러 시나리오를 비교합니다.</p><a href="https://developers.openai.com/codex/use-cases/refresh-forecast-and-plan">원문 보기</a></article>
+<article id="strategic-account-plan"><h2>전략 계정 계획 업데이트하기</h2><p>계정 및 영업 기회 기록, 통화, 스레드, 이메일, 사용 메모, 제품 요구, 이전 계획, 회사 맥락을 바탕으로 이해관계자 지도, 탐색 간극, 위험, 가치 가설, 이의 제기, 근거, 다음 조치를 갱신합니다.</p><a href="https://developers.openai.com/codex/use-cases/strategic-account-plan">원문 보기</a></article>
+<article id="refresh-course-materials"><h2>수업 자료 업데이트하기</h2><p>강의계획서, 슬라이드, 읽기 자료, 과제, 루브릭, 교과목 성과를 검토해 원본 파일을 변경하지 않고 근거 중심의 수업 자료 개선 계획을 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/refresh-course-materials">원문 보기</a></article>
+<article id="revise-lesson-package"><h2>수업 패키지 수정하기</h2><p>현재 수업 폴더, 글이나 음성으로 전달된 피드백, 승인된 파일, 확인 규칙을 바탕으로 수정 계획을 만들고 연계 자료를 갱신하고 이전 버전을 보존한 뒤 검증된 변경 기록을 만듭니다. 공식 문서는 GPT-6.3 Astra를 권합니다.</p><a href="https://developers.openai.com/codex/use-cases/revise-lesson-package">원문 보기</a></article>
+<article id="synthesize-research-evidence"><h2>연구 근거 종합하기</h2><p>논문, 연구 메모, 방법론 문서, 이전 제안서, 지원 지침, 연구비 목표를 종합해 주제, 의견 차이, 한계, 주장 검토 표시가 포함된 연구 지형도를 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/synthesize-research-evidence">원문 보기</a></article>
+<article id="track-course-engagement"><h2>수업 참여도 추적하기</h2><p>LMS 활동, 성적부, 출석, 과제 메타데이터, 지표 정의를 바탕으로 참여 패턴, 이수 간극, 평가 추세, 데이터 품질 경고를 보여주는 대시보드를 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/track-course-engagement">원문 보기</a></article>
+<article id="track-job-applications"><h2>취업 지원 현황 추적하기</h2><p>검증된 경험 메모, 이력서, 포트폴리오, 채용 공고, 진로 지침, 연락처, 마감일을 바탕으로 직무 적합도 비교, 맞춤 초안, 면접 준비, 지원 현황 트래커를 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/track-job-applications">원문 보기</a></article>
+<article id="build-student-website"><h2>학생 웹사이트 만들기</h2><p>Sites를 사용해 학생 프로젝트 내용, 디자인 선호, 접근성 요구사항, 성공 기준으로 간단한 웹사이트의 범위를 정하고 제작·테스트한 뒤 게시 전 검토를 준비합니다.</p><a href="https://developers.openai.com/codex/use-cases/build-student-website">원문 보기</a></article>
+<article id="build-exam-study-system"><h2>시험 공부 시스템 만들기</h2><p>학습 목표, 노트, 읽기 자료, 문제 세트, 이전 퀴즈, 시험 안내, 사용 가능한 시간을 바탕으로 학습 가이드, 개념 지도, 연습 일정, 문제 은행, 진도 트래커를 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/build-exam-study-system">원문 보기</a></article>
+<article id="audit-workflow"><h2>업무 흐름 점검하기</h2><p>트래커, 프로세스 문서, 인계 메모, 대시보드, 티켓 이력, 팀 논의, 제약 조건을 바탕으로 현재 업무 흐름을 정리하고 정체 지점을 찾아 자동화 준비가 된 프로세스 명세 초안을 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/audit-workflow">원문 보기</a></article>
+<article id="launch-campaign-kit"><h2>출시 캠페인 패키지 만들기</h2><p>출시 계획, 제품 메모, 트래커, 페이지 링크, 팀 논의, 크리에이티브 자료, 승인 지침을 바탕으로 검증되지 않은 주장과 스테이징 문제에 대한 검토 표시가 포함된 캠페인 패키지 초안을 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/launch-campaign-kit">원문 보기</a></article>
+<article id="consolidate-spreadsheets"><h2>스프레드시트 통합하기</h2><p>스프레드시트 내보내기, 조인 키, 목표, 세그먼트 정의, 보고 규칙을 바탕으로 정리된 조인, 차트, 인사이트, 가정, 갱신 방법, 불일치 검토가 포함된 통합 워크북을 만듭니다.</p><a href="https://developers.openai.com/codex/use-cases/consolidate-spreadsheets">원문 보기</a></article>
+<article id="weekly-work-summary"><h2>주간 업무 요약 작성하기</h2><p>캘린더, 수정한 문서, 보낸 메시지, 트래커, 프로젝트 맥락을 바탕으로 완료한 업무, 결정, 변화, 장애물, 후속 조치, 다음 우선순위를 출처 링크와 함께 요약합니다.</p><a href="https://developers.openai.com/codex/use-cases/weekly-work-summary">원문 보기</a></article>
+<article id="project-teammate"><h2>프로젝트 전담 teammate 설정하기</h2><p>하나의 프로젝트나 업무 흐름만 맡는 전담 작업을 두고 메시지, 문서, 결정, 마감, 차단 요인을 계속 추적합니다.</p><a href="https://developers.openai.com/codex/use-cases/project-teammate">원문 보기</a></article>
+<article id="track-bills-subscriptions-and-spending"><h2>청구서, 구독, 지출 추적하기</h2><p>연결된 금융 계정에서 최근 30일 지출을 점검하거나, 연결된 이메일에서 청구서와 구독을 추적합니다.</p><a href="https://learn.chatgpt.com/use-cases/track-bills-subscriptions-and-spending">원문 보기</a></article>
+<article id="manage-supply-chain-risk-in-cicd"><h2>CI/CD 의존성 보안 위험 검토하기</h2><p>Codex Security CLI로 Dependabot 경고를 분류하고 PR의 npm 의존성 변경을 검사합니다.</p><a href="https://learn.chatgpt.com/use-cases/manage-supply-chain-risk-in-cicd">원문 보기</a></article>
+<article id="set-up-security-context"><h2>보안 검토 맥락과 정책 준비하기</h2><p>위협 모델·AGENTS.md·SECURITY.md·보조 문서의 역할을 나눠 보안 스캔의 판단 근거를 준비합니다.</p><a href="https://learn.chatgpt.com/use-cases/set-up-security-context">원문 보기</a></article>
+<article id="fix-a-finding-from-your-security-scan"><h2>검토한 보안 발견 사항 수정하기</h2><p>검토한 발견 사항 하나의 패치를 살펴보고 적용한 뒤 취약 동작과 정상 동작을 함께 검증합니다.</p><a href="https://learn.chatgpt.com/use-cases/fix-a-finding-from-your-security-scan">원문 보기</a></article>
+<article id="scan-multiple-repositories"><h2>여러 저장소의 보안 스캔 정리하기</h2><p>고정된 커밋의 저장소 목록을 스캔하고 각 결과의 완료 상태·커버리지·발견 사항을 따로 검토합니다.</p><a href="https://learn.chatgpt.com/use-cases/scan-multiple-repositories">원문 보기</a></article>
+<article id="create-custom-review-workflows-with-github-actions"><h2>GitHub Actions 보안 리뷰 흐름 만들기</h2><p>팀이 정한 트리거에서 Codex Security를 실행하고 발견 사항과 커버리지 근거를 보존하는 워크플로를 준비합니다.</p><a href="https://learn.chatgpt.com/use-cases/create-custom-review-workflows-with-github-actions">원문 보기</a></article>
+<article id="run-security-reviews-from-the-cli"><h2>터미널에서 보안 변경 검토하기</h2><p>작업 트리·PR diff·선택 경로·GitHub 경고를 서로 다른 검토 범위로 나눠 CLI 근거를 남깁니다.</p><a href="https://learn.chatgpt.com/use-cases/run-security-reviews-from-the-cli">원문 보기</a></article>
+<article id="automate-security-scans-in-ci"><h2>CI 보안 스캔과 결과 검토 연결하기</h2><p>PR·기본 브랜치·예약 트리거에 맞는 스캔 범위를 정하고 보고서·커버리지와 차단 정책을 검토합니다.</p><a href="https://learn.chatgpt.com/use-cases/automate-security-scans-in-ci">원문 보기</a></article>
+<article id="review-code-changes-in-codex-desktop"><h2>데스크톱에서 코드 변경 보안 리뷰하기</h2><p>로컬 변경·커밋·브랜치·PR의 보안 발견 사항을 해당 코드와 함께 검토합니다.</p><a href="https://learn.chatgpt.com/use-cases/review-code-changes-in-codex-desktop">원문 보기</a></article>
+<article id="find-vulnerabilities-in-your-code"><h2>첫 보안 스캔의 근거 검토하기</h2><p>승인된 로컬 저장소의 표준 스캔에서 발견 사항·검증 근거·커버리지 누락을 검토합니다.</p><a href="https://learn.chatgpt.com/use-cases/find-vulnerabilities-in-your-code">원문 보기</a></article>
+<article id="build-an-ai-tour-guide"><h2>사용자가 직접 따라 하는 앱 투어 만들기</h2><p>안정적인 UI 대상과 상태를 WebMCP로 제공해 사용자가 직접 행동하는 안내 흐름을 준비합니다.</p><a href="https://learn.chatgpt.com/use-cases/build-an-ai-tour-guide">원문 보기</a></article>
+<article id="incident-to-tested-fix"><h2>사고 근거에서 재현·수정 초안 만들기</h2><p>민감정보를 제거한 사고 자료로 가설·재현·회귀 근거를 정리하고 운영 접근 없이 최소 수정 초안을 준비합니다.</p><a href="https://learn.chatgpt.com/use-cases/incident-to-tested-fix">원문 보기</a></article>
+<article id="migrate-a-validation-module"><h2>검증 모듈을 계약 유지하며 이전하기</h2><p>고정된 HTTP 계약 테스트를 실제 라우터·오류 처리·직렬화 경로에서 전후 비교하며 승인된 모듈만 이전합니다.</p><a href="https://learn.chatgpt.com/use-cases/migrate-a-validation-module">원문 보기</a></article>
+<article id="build-workshop-practice-site"><h2>해커톤 등록·제출 사이트 준비하기</h2><p>제공된 행사 일정·팀 규칙·마감과 갤러리 공개 조건으로 팀 등록·프로젝트 제출 사이트를 준비합니다.</p><a href="https://learn.chatgpt.com/use-cases/build-workshop-practice-site">원문 보기</a></article>
+<article id="build-personal-onboarding-plan"><h2>개인 진행이 비공개인 온보딩 포털 만들기</h2><p>첫 주 계획의 순서·연락처·자료와 연습 과제를 연결하고 개인 완료 상태를 분리해 보존합니다.</p><a href="https://learn.chatgpt.com/use-cases/build-personal-onboarding-plan">원문 보기</a></article>
+<article id="collect-and-schedule-team-requests"><h2>크리에이티브 요청부터 납품까지 정리하기</h2><p>요청서·검토자·합의 납품일과 피드백·초안·최종 자료를 권한별로 관리하는 앱을 준비합니다.</p><a href="https://learn.chatgpt.com/use-cases/collect-and-schedule-team-requests">원문 보기</a></article>
+<article id="compare-campaign-performance"><h2>캠페인 지출·리드를 근거로 비교하기</h2><p>출처·기간·통화·기여 배분 조건을 확인하고 같은 필터 행으로 총지출·리드·리드당 비용을 계산합니다.</p><a href="https://learn.chatgpt.com/use-cases/compare-campaign-performance">원문 보기</a></article>
+<article id="issue-to-tested-pr"><h2>작은 이슈를 검증 근거 있는 PR 초안으로</h2><p>준비된 클라우드 환경에서 기준 상태를 확인하고 인수 기준마다 테스트·문서·명령 근거를 남깁니다.</p><a href="https://learn.chatgpt.com/use-cases/issue-to-tested-pr">원문 보기</a></article>
+<!-- /case-summary -->
+</main>
+</noscript>
+    <script src="use-cases-data.js?v=71a34c7fc6ef"></script>
+    <script src="learning/course.js?v=180fb0fea2e8"></script>
+    <script src="learning/materials.js?v=bd71f9107637"></script>
+    <script src="learning/guide.js?v=2f2c348e6f0b"></script>
+    <script src="learning/reader.js?v=bcbe9129ba54"></script>
 </body>
-
 </html>

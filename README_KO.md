@@ -21,6 +21,12 @@ Codex를 처음 쓰는 사람을 위한 한국어·영어 가이드입니다.
 - `use-cases.html`과 `use-cases-data.js`에 활용 사례 목록과 데이터가 있습니다.
 - `i18n.js`에 한국어·영어 화면 문구와 가이드 텍스트가 있습니다.
 
+## 통합 사이트 수정 방법
+
+가이드와 15개 실습, 업무 사례를 같은 화면에서 한국어와 영어로 읽을 수 있습니다. 기존 주소인 `#s7`과 새 주소인 `#practice`, `#lab10`, `use-cases.html#daily-work-brief`로 바로 들어가 볼 수 있습니다.
+
+가이드는 `index.html`의 한국어 기본 본문과 `i18n.js`의 한영 문구를 함께 수정합니다. 실습은 `learning/course.js`, 화면 캡처 경로는 `learning/screens.json`, 화면 구성은 `learning/reader.js`와 `learning/theme.css`에 있습니다. Node.js와 Beautiful Soup 4가 있는 환경에서 `python3 scripts/build-learning.py`를 실행하면 `learning/guide.js`, 정적 사례 요약과 캐시 버전이 갱신됩니다. 배포 전에 두 진입 페이지를 모두 확인하세요.
+
 이 저장소에는 명시된 라이선스가 없습니다.
 
 ## 기여하기

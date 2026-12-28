@@ -21,6 +21,12 @@ Practical examples and links to official documentation help you start small and 
 - `use-cases.html` and `use-cases-data.js` contain the catalog and its data.
 - `i18n.js` contains Korean and English interface and guide text.
 
+## Updating the combined site
+
+The guide, 15 practice lessons and the case catalog share the same reader and support both languages. The original chapter URLs, including `#s7`, still work. Use `#practice`, `#lab10` and `use-cases.html#daily-work-brief` to test direct entry.
+
+Edit guide chapters in the Korean HTML fallback in `index.html` and the two languages in `i18n.js`. Edit lesson text in `learning/course.js`, screenshot locations in `learning/screens.json`, and the interface in `learning/reader.js` and `learning/theme.css`. Run `python3 scripts/build-learning.py` with Node.js and Beautiful Soup 4 available to regenerate `learning/guide.js`, the static case summaries and asset versions. Check both entry files before publishing.
+
 No license is specified for this repository.
 
 ## Contributing

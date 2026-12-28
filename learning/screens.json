@@ -1,0 +1,329 @@
+{
+  "mapping": {
+    "images/2026-12-13/power-slider-ko.webp": "old0",
+    "images/2026-12-13/model-list-ko.webp": "old1",
+    "images/codex-model-picker-20261026.jpg": "old2",
+    "images/2026-12-13/persistent-ko.webp": "old3",
+    "images/codex_cli.png": "old4",
+    "images/2026-12-13/mode-picker-ko.webp": "old5",
+    "images/2026-12-14/chat-work-ko.webp": "old6",
+    "images/2026-12-13/codex-sidebar-ko.webp": "old7",
+    "images/2026-12-13/project-ko.webp": "project",
+    "images/2026-12-14/space-sites-ko.webp": "old9",
+    "images/2026-12-13/plugin-settings-ko.webp": "pluginsettings",
+    "images/codex_IDE.png": "old11",
+    "images/2026-12-07/03-location-picker-ko.png": "old12",
+    "images/codex_cloud.png": "old13",
+    "images/2026-12-13/approval-menu-ko.webp": "old14",
+    "images/2026-12-14/dot-profile-ko.webp": "old15",
+    "images/2026-10-01/dot-customize-ko.webp": "old16",
+    "images/2026-12-14/scheduled-menu-ko.webp": "scheduledmenu",
+    "images/2026-12-14/scheduled-add-ko.webp": "old18",
+    "images/2026-12-14/scheduled-repeat-ko.webp": "repeat",
+    "images/2026-12-14/scheduled-form-ko.webp": "scheduleform"
+  },
+  "pictures": {
+    "compose": "learning/screens/compose.webp",
+    "ledger": "learning/screens/ledger.webp",
+    "roster": "learning/screens/roster.webp",
+    "formula": "learning/screens/formula.webp",
+    "mail": "learning/screens/mail.webp",
+    "tasks": "learning/screens/tasks.webp",
+    "notice": "learning/screens/notice.webp",
+    "sales": "learning/screens/sales.webp",
+    "quote": "learning/screens/quote.webp",
+    "voice": "learning/screens/voice.webp",
+    "brief": "learning/screens/brief.webp",
+    "attend": "learning/screens/attend.webp",
+    "stock": "learning/screens/stock.webp",
+    "request": "learning/screens/request.webp",
+    "before": "learning/screens/before.webp",
+    "toolbaractive": "learning/screens/toolbaractive.webp",
+    "comment": "learning/screens/comment.webp",
+    "after": "learning/screens/after.webp",
+    "plugins": "learning/screens/plugins.webp",
+    "drive": "learning/screens/drive.webp",
+    "skills": "learning/screens/skills.webp",
+    "sched": "learning/screens/sched.webp",
+    "emptyform": "learning/screens/emptyform.webp",
+    "sitebrowse": "learning/screens/sitebrowse.webp",
+    "device": "learning/screens/device.webp",
+    "sharing": "learning/screens/sharing.webp",
+    "access": "learning/screens/access.webp",
+    "livehub": "learning/screens/livehub.webp",
+    "fresh": "learning/screens/fresh.webp",
+    "rules": "learning/screens/rules.webp",
+    "review": "learning/screens/review.webp",
+    "weekly": "learning/screens/weekly.webp",
+    "excel": "learning/screens/excel.webp",
+    "slides": "learning/screens/slides.webp",
+    "sitebuild": "learning/screens/sitebuild.webp",
+    "update": "learning/screens/update.webp",
+    "skilltext": "learning/screens/skilltext.webp",
+    "deck": "learning/screens/deck.webp",
+    "totals": "learning/screens/totals.webp",
+    "project": "images/2026-12-13/project-ko.webp",
+    "pluginsettings": "images/2026-12-13/plugin-settings-ko.webp",
+    "scheduleform": "images/2026-12-14/scheduled-form-ko.webp",
+    "repeat": "images/2026-12-14/scheduled-repeat-ko.webp",
+    "scheduledmenu": "images/2026-12-14/scheduled-menu-ko.webp",
+    "old0": "images/2026-12-13/power-slider-ko.webp",
+    "old1": "images/2026-12-13/model-list-ko.webp",
+    "old2": "images/codex-model-picker-20261026.jpg",
+    "old3": "images/2026-12-13/persistent-ko.webp",
+    "old4": "learning/screens/old4.webp",
+    "old5": "images/2026-12-13/mode-picker-ko.webp",
+    "old6": "images/2026-12-14/chat-work-ko.webp",
+    "old7": "images/2026-12-13/codex-sidebar-ko.webp",
+    "old9": "images/2026-12-14/space-sites-ko.webp",
+    "old11": "learning/screens/old11.webp",
+    "old12": "learning/screens/old12.webp",
+    "old13": "learning/screens/old13.webp",
+    "old14": "images/2026-12-13/approval-menu-ko.webp",
+    "old15": "images/2026-12-14/dot-profile-ko.webp",
+    "old16": "images/2026-10-01/dot-customize-ko.webp",
+    "old18": "images/2026-12-14/scheduled-add-ko.webp"
+  },
+  "sizes": {
+    "compose": [
+      1836,
+      528
+    ],
+    "ledger": [
+      2040,
+      840
+    ],
+    "roster": [
+      2040,
+      898
+    ],
+    "formula": [
+      1960,
+      904
+    ],
+    "mail": [
+      2040,
+      1060
+    ],
+    "tasks": [
+      2040,
+      1130
+    ],
+    "notice": [
+      2040,
+      1084
+    ],
+    "sales": [
+      2040,
+      1130
+    ],
+    "quote": [
+      2040,
+      1120
+    ],
+    "voice": [
+      2040,
+      1120
+    ],
+    "brief": [
+      2040,
+      1280
+    ],
+    "attend": [
+      2040,
+      1198
+    ],
+    "stock": [
+      2040,
+      1206
+    ],
+    "request": [
+      1836,
+      390
+    ],
+    "before": [
+      1344,
+      950
+    ],
+    "toolbaractive": [
+      1626,
+      118
+    ],
+    "comment": [
+      1344,
+      734
+    ],
+    "after": [
+      1344,
+      1056
+    ],
+    "plugins": [
+      1868,
+      1032
+    ],
+    "drive": [
+      1820,
+      1612
+    ],
+    "skills": [
+      1880,
+      496
+    ],
+    "sched": [
+      2744,
+      252
+    ],
+    "emptyform": [
+      1592,
+      1032
+    ],
+    "sitebrowse": [
+      2648,
+      252
+    ],
+    "device": [
+      1172,
+      260
+    ],
+    "sharing": [
+      580,
+      824
+    ],
+    "access": [
+      1172,
+      228
+    ],
+    "livehub": [
+      1788,
+      964
+    ],
+    "fresh": [
+      1868,
+      412
+    ],
+    "rules": [
+      1836,
+      476
+    ],
+    "review": [
+      1836,
+      504
+    ],
+    "weekly": [
+      1836,
+      476
+    ],
+    "excel": [
+      1836,
+      476
+    ],
+    "slides": [
+      1836,
+      476
+    ],
+    "sitebuild": [
+      1836,
+      476
+    ],
+    "update": [
+      1836,
+      476
+    ],
+    "skilltext": [
+      2760,
+      660
+    ],
+    "deck": [
+      2784,
+      1368
+    ],
+    "totals": [
+      2672,
+      572
+    ],
+    "project": [
+      555,
+      357
+    ],
+    "pluginsettings": [
+      755,
+      321
+    ],
+    "scheduleform": [
+      684,
+      472
+    ],
+    "repeat": [
+      684,
+      424
+    ],
+    "scheduledmenu": [
+      530,
+      94
+    ],
+    "old0": [
+      373,
+      173
+    ],
+    "old1": [
+      366,
+      397
+    ],
+    "old2": [
+      280,
+      148
+    ],
+    "old3": [
+      764,
+      146
+    ],
+    "old4": [
+      1364,
+      966
+    ],
+    "old5": [
+      270,
+      171
+    ],
+    "old6": [
+      322,
+      64
+    ],
+    "old7": [
+      342,
+      306
+    ],
+    "old9": [
+      655,
+      111
+    ],
+    "old11": [
+      3824,
+      2360
+    ],
+    "old12": [
+      304,
+      164
+    ],
+    "old13": [
+      3824,
+      2474
+    ],
+    "old14": [
+      342,
+      168
+    ],
+    "old15": [
+      315,
+      466
+    ],
+    "old16": [
+      2047,
+      1223
+    ],
+    "old18": [
+      421,
+      75
+    ]
+  }
+}
