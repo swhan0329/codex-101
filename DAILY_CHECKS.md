@@ -4,6 +4,19 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-28
+부분 확인 / Partial review
+소셜 원문 확인 미완료 / Social originals not fully verified
+
+확인 시각 / Reviewed at: 2026-12-28 10:06 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Pricing](https://learn.chatgpt.com/docs/pricing) · [Plus, Pro & Business](https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business) · [Enterprise & Edu](https://help.openai.com/en/articles/11481834-chatgpt-rate-card-for-enterprise-and-edu-credit-based-pricing) | 전일 가이드의 6.3 Astra 요금 설명에 오디오·영상 계산 방식을 추가했습니다. ChatGPT Work와 Codex에서 처리한 오디오는 영상 속 소리를 포함해 초당 입력 토큰 20개로 계산합니다. 추출한 영상 프레임은 이미지 입력으로 계산하며 별도 영상 요금은 없습니다. / We expanded yesterday’s 6.3 Astra pricing note in both languages. In ChatGPT Work and Codex, processed audio counts as 20 input tokens per second, including sound in videos. Sampled frames count as image input. There’s no separate video fee. |
+| [Models](https://learn.chatgpt.com/docs/models) · [GPT-6.3 Astra](https://learn.chatgpt.com/docs/whats-new/gpt-63-astra) · [Model availability](https://help.openai.com/en/articles/20001354-choosing-a-model-in-chatgpt) | 전일 가이드와 같이 12월 11일 발표한 6.3 Astra와 6.2 Sol을 먼저 소개하고, 추가 모델 중 6.1 Terra와 6 Luna를 함께 안내합니다. ChatGPT로 CLI에 로그인해 6.3 Astra를 쓰려면 0.177.1 이상이 필요합니다. / As in yesterday’s guide, 6.3 Astra, announced December 11, and 6.2 Sol lead the list. The guide also features 6.1 Terra and 6 Luna from the additional models. With ChatGPT sign-in, 6.3 Astra requires CLI 0.177.1 or later. |
+| [Changelog](https://learn.chatgpt.com/docs/changelog) · [CLI 0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) · [Review defaults](https://github.com/openai/codex/pull/68884) | 12월 23일 출시한 0.180.0이 최신 정식 버전입니다. 검토자 지정이 없을 때 자동 검토를 기본으로 쓰려면 workspace-write 외에도 OpenAI 공급자의 엔드포인트, Guardian 활성화, 승인 정책 요건을 충족해야 합니다. / The December 23 release, 0.180.0, remains the latest stable CLI. With no reviewer specified, automatic review defaults require workspace-write, the OpenAI provider with a qualifying endpoint, Guardian enabled and a compatible approval policy. |
+| [Collections](https://learn.chatgpt.com/use-cases) · [All use cases](https://learn.chatgpt.com/use-cases/all) · [Developer Blog](https://developers.openai.com/blog) | 12개 컬렉션에서 중복을 뺀 121개 본문은 전일과 같습니다. 게시한 117개 중 영어 Starter prompt 110개가 원문과 일치하고 7개는 양쪽 모두 없습니다. 공식에만 있는 4개와 제품 화면·복사 동작은 검토 대기 중입니다. / All 121 distinct case bodies across 12 collections match yesterday’s review. Of 117 published cases, 110 English Starter prompts match exactly and seven are absent on both sides. Four official-only cases, product screens and clipboard behavior await review. |
+
 ## 2026-12-27
 부분 확인 / Partial review
 소셜 원문 확인 미완료 / Social originals not fully verified
