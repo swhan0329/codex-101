@@ -3,7 +3,7 @@
 Codex를 처음 쓰는 사람을 위한 한국어·영어 가이드입니다.
 실용적인 예제와 공식 문서 링크를 통해 작은 작업부터 시작하고 결과를 검토하도록 돕습니다.
 
-- [가이드 보기](https://swhan0329.github.io/codex-101/)
+- [한국어 가이드 보기](https://swhan0329.github.io/codex-101/) · [English](https://swhan0329.github.io/codex-101/en/)
 - [활용 사례 살펴보기](https://swhan0329.github.io/codex-101/use-cases.html)
 - [일일 점검 및 출처 기록](DAILY_CHECKS.md)
 - [공식 문서](https://learn.chatgpt.com/docs)
@@ -22,6 +22,8 @@ Codex를 처음 쓰는 사람을 위한 한국어·영어 가이드입니다.
 - `i18n.js`에 한국어·영어 화면 문구와 가이드 텍스트가 있습니다.
 
 ## 통합 사이트 수정 방법
+
+한국어 미리보기는 기본 주소를, 영어 미리보기는 `/codex-101/en/`을 공유하세요. 언어를 바꿔도 현재 읽는 위치는 주소에 남습니다. 빌드 스크립트가 `images/codex-101-ko.jpg`와 `images/codex-101-en.jpg`(1200 × 630)를 사용해 정적 미리보기 태그와 `en/` 아래 두 페이지를 생성합니다.
 
 가이드와 15개 실습, 업무 사례를 같은 화면에서 한국어와 영어로 읽을 수 있습니다. 기존 주소인 `#s7`과 새 주소인 `#practice`, `#lab10`, `use-cases.html#daily-work-brief`로 바로 들어가 볼 수 있습니다.
 

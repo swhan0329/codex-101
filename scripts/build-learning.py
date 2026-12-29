@@ -175,6 +175,93 @@ def version(m):
     return m[1] + m[2] + "?v=" + checksum + '"'
 
 
+# Share crawlers read the initial document, before the reader selects a language.
+site = "https://swhan0329.github.io/codex-101/"
+locales = {"ko": "ko_KR", "en": "en_US"}
+labs = evaluate("learning/course.js", "course.labs")
+covers = {
+    "ko": "Codex 101 — 파일 정리부터 사이트 배포까지",
+    "en": "Codex 101 — From files to your first site",
+}
+pages = {
+    "index.html": {
+        "ko": (covers["ko"], f"영수증 정산부터 첫 사이트 배포까지 직접 해 보세요. 기능 가이드 {len(data['ko'])}장, 실습 {len(labs['ko'])}개와 업무별 활용 사례 {len(cases)}개를 담았습니다."),
+        "en": (covers["en"], f"Turn receipts into a spreadsheet and publish your first site with Codex. Explore {len(data['en'])} chapters, {len(labs['en'])} hands-on lessons and {len(cases)} use cases."),
+    },
+    "use-cases.html": {
+        "ko": ("Codex 101 — 업무별 활용 사례", f"메일, 코드 리뷰, UI 구현, 데이터 분석 등 {len(cases)}개 사례에서 내 업무에 맞는 Codex 활용법을 찾아보세요."),
+        "en": ("Codex 101 — Use cases", f"Browse {len(cases)} ways to use Codex for email, code review, UI design, data analysis and other tasks."),
+    },
+}
+
+
+def preview_fields(filename, lang, urls):
+    other = "en" if lang == "ko" else "ko"
+    title, description = pages[filename][lang]
+    image = f"images/codex-101-{lang}.jpg"
+    assert Path(image).is_file(), image
+    fields = {
+        "description": description,
+        "og:type": "website",
+        "og:site_name": "Codex 101",
+        "og:url": urls[lang],
+        "og:locale": locales[lang],
+        "og:locale:alternate": locales[other],
+        "og:title": title,
+        "og:description": description,
+        "og:image": site + image,
+        "og:image:type": "image/jpeg",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": covers[lang],
+        "twitter:card": "summary_large_image",
+    }
+    for key in ("title", "description", "image", "image:alt"):
+        fields["twitter:" + key] = fields["og:" + key]
+    return fields
+
+
+def preview_head(filename, lang):
+    path = "" if filename == "index.html" else filename
+    urls = {"ko": site + path, "en": site + "en/" + path}
+    fields = preview_fields(filename, lang, urls)
+    other = preview_fields(filename, "en" if lang == "ko" else "ko", urls)
+    tags = [
+        f"<title>{html.escape(fields['og:title'])}</title>",
+        f'<link rel="canonical" href="{urls[lang]}" />',
+        *(f'<link rel="alternate" hreflang="{key}" href="{url}" />' for key, url in urls.items()),
+        f'<link rel="alternate" hreflang="x-default" href="{urls["ko"]}" />',
+    ]
+    for key, value in fields.items():
+        attr = "property" if key.startswith("og:") else "name"
+        # The reader switches in place to preserve lesson progress and scroll position.
+        swap = f' data-other="{html.escape(other[key])}"' if other[key] != value else ""
+        tags.append(f'<meta {attr}="{key}" content="{html.escape(value)}"{swap} />')
+    return "\n    ".join(tags)
+
+
+def entry_page(source, filename, lang):
+    start = source.index("<title>")
+    end = source.index('<link rel="icon"')
+    source = source[:start] + preview_head(filename, lang) + "\n    " + source[end:]
+    if lang == "ko":
+        return source
+    # Share the reader and versioned assets with the root pages. Leave hash links local.
+    title, description = pages[filename][lang]
+    start = source.index("<noscript>", source.index("<body"))
+    end = source.index("</noscript>", start)
+    fallback = (
+        '<noscript>\n<main class="plain">\n'
+        f'    <h1>{html.escape(title)}</h1>\n    <p>{html.escape(description)}</p>\n'
+        '    <p>Enable JavaScript for the interactive guide and lessons.</p>\n'
+        '    <a href="https://learn.chatgpt.com/docs">Official documentation</a>\n'
+        '</main>\n'
+    )
+    source = (source[:start] + fallback + source[end:]).replace('<html lang="ko">', '<html lang="en">', 1)
+    return re.sub(r'((?:href|src)=")(?=images/|learning/|style\.css|use-cases-data\.js)', r'\1../', source)
+
+
+Path("en").mkdir(exist_ok=True)
 for filename in ["index.html", "use-cases.html"]:
     p = Path(filename)
     source = p.read_text()
@@ -202,7 +289,8 @@ for filename in ["index.html", "use-cases.html"]:
         version,
         source,
     )
-    p.write_text(source)
+    p.write_text(entry_page(source, filename, "ko"))
+    (Path("en") / filename).write_text(entry_page(source, filename, "en"))
 print(
     "Bilingual guide built.", len(data["ko"]), "chapters and", len(cases), "use cases."
 )

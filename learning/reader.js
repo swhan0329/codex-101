@@ -25,8 +25,11 @@ const read = (k) => {
       localStorage.setItem(k, v);
     } catch {}
   };
+// Resolve screenshots against the shared reader, even after a locale URL change.
+const siteRoot = new URL('../', document.currentScript.src);
 const params = new URLSearchParams(location.search);
-let lang = (params.get('lang') || read('codex101_lang') || 'ko') === 'en' ? 'en' : 'ko',
+const initialLang = document.documentElement.lang === 'en' ? 'en' : read('codex101_lang');
+let lang = (params.get('lang') || initialLang) === 'en' ? 'en' : 'ko',
   spot = 0,
   level = -1,
   category = 'all',
@@ -41,7 +44,10 @@ const T = (a, b) => (lang === 'ko' ? a : b),
   pad = (i) => String(i).padStart(2, '0'),
   tr = (o, k) => (lang === 'ko' ? o[k] : o[k + 'En']);
 const [cats, cases] = db.catalog,
-  { intro, pictures, files } = db;
+  { intro, files } = db,
+  pictures = Object.fromEntries(
+    Object.entries(db.pictures).map(([key, path]) => [key, new URL(path, siteRoot).href]),
+  );
 const ico = (d, w = 18) =>
   `<svg aria-hidden="true" width="${w}" height="${w}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
 const arrow = ico('M4 12h16m-7-7 7 7-7 7'),
@@ -129,10 +135,27 @@ let noticeOff = read(bookKey) === '1';
 function notice() {
   return `<div class="notice"><a href="#book"><b>${T('전자책 유료판 · 제7판', 'Paid e-book · 7th edition')}</b> <span>${T('2026.12.14 개정', 'Revised Dec 14, 2026')}</span> ${arrow}</a><button id="hideNotice" aria-label="${T('전자책 안내 닫기', 'Dismiss book announcement')}">×</button></div>`;
 }
+function syncSharePreview() {
+  if (document.documentElement.lang !== lang) {
+    for (const meta of all('head meta[data-other]')) {
+      [meta.content, meta.dataset.other] = [meta.dataset.other, meta.content];
+    }
+    const canonical = document.querySelector('link[rel="canonical"]');
+    const alternate = document.querySelector(`link[hreflang="${lang}"]`);
+    if (canonical && alternate) canonical.href = alternate.href;
+    document.documentElement.lang = lang;
+  }
+  if (location.protocol === 'file:') return;
+  const url = new URL(location.href);
+  const leaf = url.pathname.endsWith('use-cases.html') ? 'use-cases.html' : '';
+  url.pathname = siteRoot.pathname + (lang === 'en' ? 'en/' : '') + leaf;
+  if (url.searchParams.has('lang')) url.searchParams.delete('lang');
+  if (url.href !== location.href) history.replaceState(history.state, '', url);
+}
 function frame(i, title) {
   $('announcement').innerHTML = !noticeOff && i === 0 ? notice() : '';
 
-  document.documentElement.lang = lang;
+  syncSharePreview();
   document.title = title + ' · Codex 101';
   $('head').innerHTML =
     `<nav aria-label="${T('주 메뉴', 'Main menu')}"><a aria-label="${T('Codex 101 홈', 'Codex 101 home')}" class="logo" href="#home">${ico('M3 5l7 7-7 7m10 0h8', 26)}Codex 101</a><div class="menu">${tabs()
@@ -981,11 +1004,6 @@ function changeLang(next) {
     picked = all('.answer').find((a) => a.matches('.wrong,.right'))?.dataset.ans;
   lang = next;
   save('codex101_lang', lang);
-  try {
-    const u = new URL(location.href);
-    u.searchParams.set('lang', lang);
-    history.replaceState(null, '', u.href);
-  } catch {}
   show(original);
   all('main details').forEach((d, j) => (d.open = !!open[j]));
   if ($('period')) {
