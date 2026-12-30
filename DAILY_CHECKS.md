@@ -26,6 +26,14 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 | [Ryan Lopopolo](https://x.com/_lopopolo/status/2136586224014184926) · [Alexander Embiricos](https://x.com/embirico/status/2134118565339082989) · [Tibo](https://x.com/thsottiaux/status/2135265881873690766) · [Prompting](https://learn.chatgpt.com/docs/prompting) | 코드 한 계층의 중복 정리와 참고 자료가 있는 재현 과제를 구분해 평가하는 방법을 담았습니다. 모델을 바꾸는 이유에 관한 질문에는 직접 기록해 볼 예시를 덧붙였습니다. / The guide now covers removing duplication in a single layer and evaluating recreations separately from original designs. A question about switching models inspired a short logging exercise. |
 | [Dominik Kundel](https://x.com/dkundel/status/2131522632688291959) · [VB Srivastav](https://x.com/reach_vb/status/2132131434362023943) · [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) | 12월 11일부터 공개된 글을 다시 살펴보며 12월 12일 영상 검토 글과 14일 자동화 비교 사례도 보완했습니다. 개별 원문 87건을 확인했고, 모든 게시물과 첨부 미디어를 빠짐없이 확인했는지는 검증하지 못했습니다. / The overlap from December 11 also surfaced a December 12 animation review and a December 14 automation comparison. We verified 87 individual originals. Coverage of the full interval and media remains partial. |
 
+미디어 추가 확인 / Media follow-up at 14:53 KST (UTC+09:00).
+
+| 범위 / Scope | 결과 / Result |
+| --- | --- |
+| [Gabriel Chua · X](https://x.com/gabrielchua/status/2137839948363690481) · [Prompt · X](https://x.com/gabrielchua/status/2131581548998840666) · [Tidal.html · X](https://x.com/gabrielchua/status/2131581550936678445) | 12월 29일 사진 네 장과 12월 12일 요청·첨부 화면을 대조했습니다. 사진별로 참고할 부분을 정하는 예시와, 100KB 미만이라는 요청을 화면에 표시된 87KB와 비교하는 방법을 한영으로 추가했습니다. / We reviewed the December 29 gallery and December 12 prompt and screenshot. Two bilingual tips show how to give each photo a role and compare a file size limit of under 100 KB with the displayed 87 KB. |
+| [Ryan Lopopolo · X](https://x.com/_lopopolo/status/2132369121182646524) · [Agent Platforms for Inventing Agents](https://hyperbo.la/w/agent-platform/) | 12월 14일에 Ryan이 공유한 9월 5일 글에서 모델·자료·도구를 나누는 설명을 확인했습니다. 보고서에 특정 월이 빠졌을 때 파일 접근과 데이터 누락을 구분하는 연습을 덧붙였습니다. / Ryan’s December 14 link points to his September 5 article on separating model, context and tools. Our exercise distinguishes an unreadable file from an empty one when a month is missing from a report. |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) | 앞서 보류한 14건에서 이미지 13장과 무음 GIF 4개를 직접 검토했습니다. 세 건을 반영해 한영 팁이 89개에서 92개로 늘었습니다. 전체 소셜 기간은 부분 확인입니다. / We inspected 13 images and four silent GIFs across all 14 pending posts. Three posts supplied new tips, bringing each language from 89 to 92. Overall social coverage remains partial. |
+
 ## 2026-12-28
 부분 확인 / Partial review
 소셜 원문 확인 미완료 / Social originals not fully verified
