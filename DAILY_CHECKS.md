@@ -4,6 +4,19 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-30
+부분 확인 / Partial review
+소셜 원문 확인 미완료 / Social originals not fully verified
+
+확인 시각 / Reviewed at: 2026-12-30 10:10 KST (UTC+09:00).
+
+| Scope / 범위 | Result / 결과 |
+| --- | --- |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) · [CLI defaults](https://github.com/openai/codex/pull/67380) | 12월 28일과 같은 추천 순서로 6.3 Astra와 6.2 Sol을 먼저 소개합니다. 12월 23일 출시한 CLI 0.180.0이 최신 정식판입니다. 모델과 추론 강도를 지정하지 않은 적격 개인·Business 계정의 새 대화형 CLI 세션에서 6.3 Astra의 기본 추론 강도를 Low로 바로잡았습니다. 데스크톱 Light와 같은 강도입니다. / As on December 28, 6.3 Astra and 6.2 Sol lead the recommendations. CLI 0.180.0, released December 23, remains the latest stable release. We corrected the default effort for 6.3 Astra in new interactive CLI sessions on eligible personal and Business accounts with no model or effort configured. The CLI calls it Low, equivalent to Light on desktop. |
+| [Business limits](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits) · [Pricing](https://learn.chatgpt.com/docs/pricing) · [Rate card](https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business) | Business Standard·Premium 좌석에서 지원 모델의 Fast는 2026년 12월 31일까지 포함 사용량과 워크스페이스 크레딧 모두 Standard 요율입니다. 이후에는 모델별 Fast 요율이 적용된다는 설명을 요약과 요금 안내에 추가했습니다. / Through December 31, 2026, Fast on supported models uses the Standard rate for both included usage and workspace credits on Business Standard and Premium seats. The highlights and pricing chapter now explain that regular Fast rates apply afterward. |
+| [December 23 release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) · [Sound generation](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex) · [OpenAI Developer Blog](https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better) | 12월 23일 발표 때 순차 배포로 안내한 사운드 생성은 모든 유료 플랜의 웹·데스크톱에서 제공됩니다. ChatGPT Work에서는 높은 추론 강도가 필요합니다. 12월 29일 Axel Delafosse가 소개한 우주정거장의 펌프 소리 사례를 한영 가이드에 반영했습니다. 제품 화면과 시각 변경 검수는 대기 중입니다. / The December 23 announcement described a rollout. Sound generation is now available on web and desktop across all paid plans and requires higher reasoning in ChatGPT Work. Both languages now include Axel Delafosse’s December 29 example of a pump’s hum in a virtual space station. Product UI and visual changes await review. |
+| [Collections](https://learn.chatgpt.com/use-cases) · [All use cases](https://learn.chatgpt.com/use-cases/all) | 12월 28일에 확인한 공식 사례 121개의 본문은 오늘도 일치합니다. 게시한 117개 중 영어 시작 프롬프트 110개가 원문과 같고 7개는 양쪽 모두 없습니다. 공식 목록에만 있는 4개는 검토 대기 중입니다. / The 121 distinct case bodies across 12 collections match the December 28 review. Of 117 published cases, 110 English starter prompts match exactly and seven are absent on both sides. Four official-only cases await review. |
+
 ## 2026-12-28
 부분 확인 / Partial review
 소셜 원문 확인 미완료 / Social originals not fully verified
