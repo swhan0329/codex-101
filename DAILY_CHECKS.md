@@ -4,6 +4,21 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2026-12-31
+부분 확인 / Partial review
+소셜 원문 확인 미완료 / Social originals not fully verified
+
+확인 시각 / Reviewed at: 2026-12-31 10:12 KST (UTC+09:00).
+
+| 범위 / Scope | 결과 / Result |
+| --- | --- |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) | 12월 30일과 마찬가지로 복잡한 작업에는 6.3 Astra, 일상 작업에는 6.2 Sol을 권장합니다. 변경 기록의 최신 CLI 정식판은 12월 23일자 0.180.0입니다. / As on December 30, the guide recommends 6.3 Astra for demanding projects and 6.2 Sol for everyday tasks. The latest stable CLI in the changelog is 0.180.0, released December 23. |
+| [Business limits](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits) · [Rate card](https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business) · [Pricing](https://learn.chatgpt.com/docs/pricing) | 전날 요금표에서 빠진 Business Premium을 추가했습니다. Standard의 5시간 한도가 초기화돼도 주간 한도는 충전되지 않습니다. Premium은 주간 한도만 적용되고 기존 Codex 전용 좌석은 첫 요청부터 워크스페이스 크레딧을 씁니다. 지원 모델의 Business Fast 한시 요율은 12월 31일까지입니다. / We added Premium to the Business comparison. A five-hour reset on Standard does not replenish the weekly allowance. Premium has only a weekly limit. Legacy Codex-only seats use workspace credits from the first request. Business Fast uses the Standard rate on supported models through December 31. |
+| Tibo · [진행 요약 / Progress summaries](https://x.com/thsottiaux/status/2138418160546218012) · [제목 / Titles](https://x.com/thsottiaux/status/2138396989427707926) · [모델 비교 / Model comparison](https://x.com/thsottiaux/status/2138184585750180332) | 12월 30~31일 한국 시간 기준 원문 세 건을 바탕으로 메시지 수와 한도 소모량의 차이, 같은 과제로 모델을 비교하는 방법을 한영 팁에 추가했습니다(92개 → 94개). 영수증 비교는 편집 예시입니다. / Three posts from December 30–31 KST informed two bilingual tips, bringing the total from 92 to 94. They cover the difference between message counts and usage, and how to compare models on the same task. The receipt exercise is an editorial example. |
+| [Collections](https://learn.chatgpt.com/use-cases) · [All use cases](https://learn.chatgpt.com/use-cases/all) | 공식 컬렉션 12개와 사례 121개 본문을 전날과 대조했습니다. 게시된 117개 중 영어 시작 프롬프트 110개가 일치했고 7개는 양쪽 모두 없었습니다. 공식 목록에만 있는 4개는 검토 중입니다. / The 12 collections and 121 case bodies match the previous review. Of the 117 published cases, 110 English starter prompts match exactly and seven are absent on both sides. Four official-only cases await review. |
+
+한영 가이드에 요금 설명과 실무 팁을 반영했습니다. 소셜 전체 기간과 영상 음성 검토, 제품 화면 및 시각 변경 검수는 남아 있습니다. / Both languages now include the pricing clarifications and field tips. Full social coverage, video audio review, product UI checks and visual review remain incomplete.
+
 ## 2026-12-30
 부분 확인 / Partial review
 소셜 원문 확인 미완료 / Social originals not fully verified
