@@ -4,6 +4,21 @@ Check dates record the sources and scope actually reviewed. Guide modification d
 
 점검일은 실제로 확인한 출처와 범위를 기록합니다. 가이드 수정일은 내용이 바뀔 때만 갱신합니다. 점검을 완료하고 관련 변경이 없다고 확인한 날에도 날짜별 기록을 남길 수 있습니다.
 
+## 2027-01-01
+부분 확인 / Partial review
+소셜 원문 확인 미완료 / Social originals not fully verified
+
+확인 시각 / Reviewed at: 2027-01-01 10:08 KST (UTC+09:00).
+
+| 범위 / Scope | 결과 / Result |
+| --- | --- |
+| [Models](https://learn.chatgpt.com/docs/models) · [Changelog](https://learn.chatgpt.com/docs/changelog) | 12월 31일과 같이 복잡한 작업에는 GPT-6.3 Astra, 일상 코딩에는 GPT-6.2 Sol을 권장합니다. 12월 23일자 CLI 0.180.0은 적격 workspace-write 세션에서 검토자를 지정하지 않으면 자동 검토를 기본으로 사용합니다. / As on December 31, GPT-6.3 Astra is recommended for demanding tasks and GPT-6.2 Sol for everyday coding. CLI 0.180.0, released December 23, defaults to automatic review in eligible workspace-write sessions when no reviewer is specified. |
+| [Business limits](https://help.openai.com/en/articles/12003714-chatgpt-business-models-and-limits) · [Rate card](https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business) · [Pricing](https://learn.chatgpt.com/docs/pricing) | 12월 31일까지 공지된 두 혜택을 구분했습니다. Business Standard·Premium 좌석의 Fast 특례가 끝나면 GPT-6.3 Astra의 포함 사용량과 크레딧 차감률은 각각 Standard 속도의 2배입니다. 2026년 11월 23일~12월 7일에 만든 워크스페이스의 주간 사용량 2배 혜택도 12월 31일까지이며 Standard의 5시간 한도는 그대로였습니다. / The guide now distinguishes two offers through December 31. After the Business Fast offer, GPT-6.3 Astra draws on included usage or credits at twice the Standard rate for both Standard and Premium seats. The double weekly allowance for workspaces created November 23–December 7, 2026 also ran through December 31 and left the Standard five-hour limit unchanged. |
+| [Dominik](https://x.com/dkundel/status/2138788528352059844) · [Brent · 화면 설명 / Annotations](https://x.com/chefbrent/status/2138697331067289813) · [조건 / Constraints](https://x.com/chefbrent/status/2138677320911323399) · [후속 질문 / Follow-up](https://x.com/chefbrent/status/2138678106265399731) | 한국 시간 1월 1일자 답글 네 건을 바탕으로 캐릭터 동작 조정, 낯선 앱의 화면 설명, 같은 대화에서 조건을 추가하는 방법을 소개했습니다. 한영 팁은 94개에서 97개로 늘었습니다. 예시 요청은 가이드에서 작성했습니다. / Four replies dated January 1 KST informed three tips on refining animations, requesting annotations in a new app and adding constraints in a follow-up. Both languages now have 97 tips, up from 94. The guide supplies its own examples. |
+| [Collections](https://learn.chatgpt.com/use-cases) · [All use cases](https://learn.chatgpt.com/use-cases/all) | 12개 컬렉션과 공식 사례 121개의 본문은 12월 31일과 같습니다. 게시된 117개 중 영어 시작 프롬프트 110개가 원문과 일치하고 7개는 양쪽 모두 없습니다. 공식 목록에만 있는 4개는 검토 중입니다. / The 12 collections and 121 case bodies match December 31. Of 117 published cases, 110 English starter prompts match the originals and seven have no prompt on either side. Four official-only cases await review. |
+
+한영 가이드에 Business 요율과 주간 한도, 실무 팁을 반영했습니다. 소셜 전체 기간과 영상·음성 검토, 제품 화면과 시각 변경 검수는 남아 있습니다. / Both languages now cover the Business rates, weekly limits and field tips. Social history, video and audio review, product UI checks and visual review remain incomplete.
+
 ## 2026-12-31
 부분 확인 / Partial review
 소셜 원문 확인 미완료 / Social originals not fully verified
